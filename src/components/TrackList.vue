@@ -48,11 +48,11 @@ const sortBy = (k) => {
     <h2>Alle {{ s.total }} nummers</h2>
     <div class="flex flex-wrap gap-2.5">
       <input v-model="q" type="search" placeholder="Zoek op titel of artiest" aria-label="Zoeken" :class="field" class="flex-[1_1_240px]" />
-      <select v-model="who" aria-label="Toegevoegd door" :class="field">
+      <select v-model="who" aria-label="Toegevoegd door" :class="field" class="chevron pr-11">
         <option value="">Iedereen</option>
         <option v-for="p in s.profiles" :key="p.name" :value="p.name">{{ p.label }} ({{ p.count }})</option>
       </select>
-      <select v-model="genre" aria-label="Genre" :class="field">
+      <select v-model="genre" aria-label="Genre" :class="field" class="chevron pr-11">
         <option value="">Alle genres</option>
         <option v-for="[g, n] in s.genres" :key="g" :value="g">{{ g }} ({{ n }})</option>
       </select>
