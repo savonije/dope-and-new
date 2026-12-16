@@ -83,6 +83,9 @@ onBeforeUnmount(() => { observer?.disconnect(); clearTimeout(nudgeTimer); remove
       @animationend="nudge = false"
       @pointerdown="onPointerDown" @pointermove="onPointerMove" @pointerup="onPointerUp" @pointercancel="onPointerUp"
     ><slot /></main>
+    <p class="pointer-events-none absolute top-3.5 right-[clamp(16px,4vw,40px)] rounded-full bg-black/80 px-3 py-1 text-[14px] font-extrabold text-white tabular-nums">
+      {{ current + 1 }}/{{ count }}
+    </p>
     <nav class="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-2.5 px-[clamp(16px,4vw,40px)] py-3.5">
       <button :class="arrow" aria-label="Vorige" :disabled="current === 0" @click="go(current - 1)">←</button>
       <div class="flex flex-1 justify-center gap-1.5">
