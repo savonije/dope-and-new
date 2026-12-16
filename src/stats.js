@@ -52,7 +52,7 @@ export function buildStats() {
     addersByArtist.get(a).add(t.addedBy)
   }
 
-  const profiles = people.map(([name, count]) => {
+  const profiles = people.map(([name, count], i) => {
     const mine = tracks.filter((t) => t.addedBy === name)
     const [topMonth, topMonthCount] = countBy(mine, (t) => t.addedAt.slice(0, 7))[0]
     const exact = mine.filter((t) => !t.approxDate)
@@ -65,7 +65,7 @@ export function buildStats() {
       minutes: Math.round(mine.reduce((s, t) => s + t.duration, 0) / 60),
       explicit: mine.filter((t) => t.explicit).length,
       topArtists: countBy(mine, (t) => t.artists).slice(0, 3),
-      rank: people.filter(([, n]) => n > count).length + 1,
+      rank: i + 1,
       genres: countBy(mine, (t) => t.genre).slice(0, 4),
       first: mine.reduce((a, b) => (b.addedAt < a.addedAt ? b : a)),
       topMonth: {
