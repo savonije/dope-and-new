@@ -13,7 +13,6 @@ import RecordSlide from './components/slides/RecordSlide.vue'
 import OutroSlide from './components/slides/OutroSlide.vue'
 
 const stats = buildStats()
-// Na "wie deelde het meest" krijgt elke bijdrager een eigen kaart.
 const slides = [IntroSlide, TimeSlide, GenreSlide, ArtistSlide, ShareSlide, ...stats.profiles.map((p) => [PersonSlide, p]), TimelineSlide, RecordSlide, OutroSlide]
   .map((x) => [].concat(x))
 </script>

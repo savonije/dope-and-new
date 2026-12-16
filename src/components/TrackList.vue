@@ -19,7 +19,6 @@ const cols = [
   ['addedAt', 'Datum'],
   ['duration', 'Duur'],
 ]
-// Genre en datum vallen op smalle schermen weg.
 const narrowHidden = (k) => (k === 'genre' || k === 'addedAt') && 'max-sm:hidden'
 const field = 'min-h-11 rounded-full border border-line bg-field px-4 py-[11px] text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-green'
 

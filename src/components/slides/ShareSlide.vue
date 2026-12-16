@@ -8,7 +8,6 @@ const [first, second] = s.profiles
   <Slide bg="var(--color-dark)">
     <p class="text-[15px] font-semibold opacity-85">Wie deelde het meest?</p>
     <h2>{{ first.label }} vulde {{ Math.round(first.share * 100) }}% van de lijst. {{ second.label }} zit hem op de hielen.</h2>
-    <!-- Wordt van links naar rechts onthuld zodra de kaart in beeld komt. -->
     <div
       class="flex h-16 w-full overflow-hidden rounded-lg [clip-path:inset(0_100%_0_0)] in-view:[clip-path:inset(0)] in-view:transition-[clip-path] in-view:delay-200 in-view:duration-1200 in-view:ease-[cubic-bezier(0.6,0,0.2,1)]"
     >

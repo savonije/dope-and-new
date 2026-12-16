@@ -2,7 +2,6 @@ import allTracks from './data/tracks.json'
 import playlist from './data/playlist.json'
 import contributors from './data/contributors.json'
 
-// Alleen wat in het playlist-jaar is toegevoegd telt mee; de start in december 2025 valt erbuiten.
 const tracks = allTracks.filter((t) => t.addedAt.startsWith(String(playlist.year)))
 
 const MONTHS = ['jan', 'feb', 'mrt', 'apr', 'mei', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec']
@@ -18,8 +17,6 @@ const countBy = (items, key) => {
   return [...map.entries()].sort((a, b) => b[1] - a[1])
 }
 
-// Afbeeldingen staan in src/assets/img, zodat Vite ze een hash in de naam geeft: een vervangen foto
-// krijgt een nieuwe URL en is meteen zichtbaar. Data verwijst met alleen de bestandsnaam.
 const images = import.meta.glob('./assets/img/*', { eager: true, import: 'default' })
 export const imgUrl = (name) => images[`./assets/img/${name}`]
 
@@ -49,7 +46,6 @@ export function buildStats() {
   const longest = tracks.reduce((a, b) => (b.duration > a.duration ? b : a))
   const shortest = tracks.reduce((a, b) => (b.duration < a.duration ? b : a))
 
-  // Artiest -> wie er een nummer van toevoegde, voor "alleen dankzij jou".
   const addersByArtist = new Map()
   for (const t of tracks) for (const a of t.artists) {
     if (!addersByArtist.has(a)) addersByArtist.set(a, new Set())
@@ -69,14 +65,13 @@ export function buildStats() {
       minutes: Math.round(mine.reduce((s, t) => s + t.duration, 0) / 60),
       explicit: mine.filter((t) => t.explicit).length,
       topArtists: countBy(mine, (t) => t.artists).slice(0, 3),
-      rank: people.filter(([, n]) => n > count).length + 1, // gelijke aantallen delen een plek
+      rank: people.filter(([, n]) => n > count).length + 1,
       genres: countBy(mine, (t) => t.genre).slice(0, 4),
       first: mine.reduce((a, b) => (b.addedAt < a.addedAt ? b : a)),
       topMonth: {
         label: MONTHS_LONG[+topMonth.slice(5) - 1] + (+topMonth.slice(0, 4) !== playlist.year ? ` ${topMonth.slice(0, 4)}` : ''),
         count: topMonthCount,
       },
-      // Pas bij 5+ exacte datums zegt een favoriete weekdag iets.
       weekday: exact.length >= 5 ? WEEKDAYS[countBy(exact, (t) => new Date(`${t.addedAt}T12:00`).getDay())[0][0]] : null,
       exclusives: [...addersByArtist].filter(([, who]) => who.size === 1 && who.has(name)).length,
     }

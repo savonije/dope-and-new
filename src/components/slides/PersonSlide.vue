@@ -4,7 +4,6 @@ import Bars from '../Bars.vue'
 import { fmtDate, imgUrl } from '../../stats'
 const { s, p } = defineProps({ s: Object, p: Object })
 const [topArtist, topArtistCount] = p.topArtists[0]
-// Alleen feitjes die bij deze persoon iets zeggen.
 const facts = [
   p.count > 1 && ['Eerste nummer', `${p.first.title} van ${p.first.artists[0]}, ${fmtDate(p.first.addedAt)}`],
   topArtistCount > 1 && ['Meest toegevoegd', `${topArtist}, ${topArtistCount} keer`],
@@ -20,12 +19,9 @@ const facts = [
       <div class="absolute -right-[0.06em] -bottom-[0.22em] text-[min(80vmin,620px)] leading-none font-extrabold tracking-[-0.06em] text-transparent [-webkit-text-stroke:2px_#0b0b0b2e]">{{ p.rank }}</div>
     </template>
 
-    <!-- Mobiel: foto naast label en naam, persona eronder over de hele breedte. Vanaf md: foto naast alle drie. -->
     <header class="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3.5 gap-y-2 xs:gap-x-7 xs:gap-y-3.5 md:items-end">
       <p class="col-start-1 row-start-1 self-center text-[15px] font-semibold opacity-85">Plek {{ p.rank }} van {{ s.people.length }}</p>
       <div class="@container col-start-1 row-start-2">
-        <!-- Naam vult de beschikbare breedte (cqi). Bricolage 800 is tot ~0,56em per letter breed, vandaar 0,6.
-             Korte namen rekenen als 6 letters, zodat "Rob" niet groter wordt dan "Lorenz". -->
         <h2
           class="text-[min(11rem,calc(100cqi/(max(var(--len),6)*0.6)))] leading-[0.9] tracking-[-0.04em]"
           :style="{ '--len': p.label.length }"
@@ -36,9 +32,7 @@ const facts = [
         class="col-start-2 row-span-2 row-start-1 aspect-square w-19 self-end overflow-hidden rounded-xl md:row-span-3 md:w-[clamp(180px,22vw,250px)]"
         :style="{ background: p.color }"
       >
-        <!-- Duotoon: zwart-wit foto vermenigvuldigd met de kleur van de persoon, zodat kleur- en zw-foto's één geheel vormen. -->
         <img v-if="p.photo" :src="imgUrl(p.photo)" alt="" class="size-full object-cover mix-blend-multiply contrast-115 grayscale" />
-        <!-- Zonder foto: de eerste letter, geschaald op de tegel. -->
         <div v-else class="@container grid size-full place-items-center bg-ink" :style="{ color: p.color }" aria-hidden="true">
           <span class="text-[72cqi] leading-none font-extrabold">{{ p.label[0].toUpperCase() }}</span>
         </div>

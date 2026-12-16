@@ -1,11 +1,10 @@
 @import "tailwindcss";
 
-/* SlideDeck zet .in op de kaart die in beeld is; in-view:… start daar animaties en overgangen. */
 @custom-variant in-view (:where(.in) &);
 
 @theme {
   --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
-  --breakpoint-xs: 35rem; /* 560px: grens tussen telefoon en de rest */
+  --breakpoint-xs: 35rem;
 
   --color-ink: #0b0b0b;
   --color-dark: #121212;
@@ -30,7 +29,6 @@
     33% { transform: translate(2.5vmin, -3vmin) scale(1.04); }
     66% { transform: translate(-3vmin, 2vmin) scale(0.97); }
   }
-  /* Nudge op de eerste kaart: kort naar links zodat de volgende kaart piept. */
   @keyframes peek {
     0%, 50%, 100% { transform: none; }
     25% { transform: translateX(-64px); }
@@ -51,14 +49,12 @@
   }
 }
 
-/* Decoratieve bollen. Ze drijven langzaam, alleen op de kaart in beeld. */
 @utility blob {
   position: absolute;
   border-radius: 9999px;
   pointer-events: none;
   will-change: transform;
   animation: var(--animate-drift);
-  /* Tweede bol op een kaart: ander tempo en startpunt, zodat ze niet synchroon bewegen. */
   & + & { animation-duration: 23s; animation-delay: -9s; animation-direction: reverse; }
   :where(section:not(.in)) & { animation-play-state: paused; }
 }
