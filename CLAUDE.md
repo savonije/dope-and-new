@@ -59,6 +59,7 @@ src/
 ```json
 {
   "pos": 1,                      // positie in de playlist (1..161)
+  "id": "39sGDx9LdItlrMKBNl1JkL", // Spotify track-ID, voor de link in de nummerlijst
   "title": "solo",
   "artists": ["Fred again..", "Blanco"],
   "addedBy": "Kevin",            // Spotify-weergavenaam van wie het nummer toevoegde
@@ -136,7 +137,7 @@ const grab = () => {
   g.querySelectorAll('[data-testid="tracklist-row"]').forEach(r => {
     const c = [...r.querySelectorAll('[role="gridcell"]')]; if (c.length < 6) return
     const t = r.querySelector('[data-testid="internal-track-link"]')
-    rows[c[0].innerText.trim()] = { pos: +c[0].innerText.trim(), title: t?.textContent,
+    rows[c[0].innerText.trim()] = { pos: +c[0].innerText.trim(), id: t?.getAttribute('href')?.split('/track/')[1], title: t?.textContent,
       artists: [...c[1].querySelectorAll('a[href*="/artist/"]')].map(a => a.textContent),
       album: c[2]?.innerText.trim(), addedBy: c[3]?.innerText.trim(), added: c[4]?.innerText.trim(),
       duration: c[5]?.innerText.trim(), explicit: !!c[1].querySelector('[aria-label="Explicit"]') }
@@ -155,5 +156,4 @@ De Spotify-DOM (testids, aria-labels) kan veranderen; controleer daarom eerst of
 - Genres automatisch ophalen via de Spotify Web API (artist-endpoint, vereist een eigen app en client credentials).
   Spotify geeft voor veel artiesten geen of weinig genres, dus houd de handmatige buckets als fallback.
 - Deelbare afbeelding per kaart (bijv. met html-to-image) voor in de groepsapp.
-- Klikbare tracks naar Spotify: de track-ID's zitten nog niet in `tracks.json` en moeten bij de volgende scrape mee.
 - Een jaar-switcher, zodat er een 2027-versie naast kan.

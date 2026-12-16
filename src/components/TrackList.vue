@@ -77,7 +77,7 @@ const sortBy = (k) => {
           <tr v-for="t in rows" :key="t.pos" class="hover:bg-row">
             <td class="text-muted tabular-nums">{{ t.pos }}</td>
             <td>
-              <b>{{ t.title }}</b>
+              <a :href="`https://open.spotify.com/track/${t.id}`" target="_blank" class="font-bold hover:text-green hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-green">{{ t.title }}</a>
               <span v-if="t.explicit" class="ms-1.5 inline-block rounded-[2px] bg-muted px-1 align-[2px] text-[10px] font-extrabold text-dark" title="Explicit">E</span>
               <small class="block text-[13px] text-muted">{{ t.artists.join(', ') }}</small>
             </td>
