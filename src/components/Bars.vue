@@ -4,23 +4,18 @@ const max = Math.max(...items.map(([, n]) => n))
 </script>
 
 <template>
-  <div class="bars">
-    <div v-for="([label, n], i) in items" :key="label" class="bar">
-      <span>{{ label }}</span><b :style="{ width: (n / max) * 100 + '%', '--i': i }" /><span>{{ n }}</span>
+  <div class="grid w-full gap-1.5 xs:gap-[9px]">
+    <div
+      v-for="([label, n], i) in items" :key="label"
+      class="grid grid-cols-[minmax(0,44%)_minmax(0,1fr)_1.8em] items-center gap-2 text-[13px] leading-[1.2] font-semibold xs:grid-cols-[minmax(0,13em)_minmax(0,1fr)_2.4em] xs:gap-2.5 xs:text-[15px] xs:leading-[1.45]"
+    >
+      <span>{{ label }}</span>
+      <!-- Groeit elke keer dat de kaart in beeld komt (in-view), de balken na elkaar. -->
+      <b
+        class="block h-3 origin-left scale-x-0 rounded bg-current xs:h-[26px] in-view:scale-x-100 in-view:transition-transform in-view:duration-900 in-view:ease-snappy"
+        :style="{ width: (n / max) * 100 + '%', transitionDelay: `${150 + i * 70}ms` }"
+      />
+      <span class="text-end font-extrabold">{{ n }}</span>
     </div>
   </div>
 </template>
-
-<style scoped>
-.bars { display: grid; gap: 9px; width: 100%; }
-.bar { display: grid; grid-template-columns: minmax(0, 13em) minmax(0, 1fr) 2.4em; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; }
-.bar b { height: 26px; border-radius: 4px; background: currentColor; display: block; transform: scaleX(0); transform-origin: left; }
-/* .in zet SlideDeck op de kaart die in beeld is: de balken groeien elke keer dat je erop komt. */
-.in .bar b { transform: none; transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) calc(0.15s + var(--i) * 70ms); }
-.bar span:last-child { text-align: end; font-weight: 800; }
-@media (max-width: 560px) {
-  .bars { gap: 6px; }
-  .bar { grid-template-columns: minmax(0, 44%) minmax(0, 1fr) 1.8em; gap: 8px; font-size: 13px; line-height: 1.2; }
-  .bar b { height: 12px; }
-}
-</style>

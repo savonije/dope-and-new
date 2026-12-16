@@ -10,6 +10,8 @@ let observer
 let drag = null
 let nudgeTimer
 
+const arrow = 'pointer-events-auto size-12 cursor-pointer rounded-full bg-black/80 text-xl font-extrabold text-white disabled:cursor-default disabled:opacity-35 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white'
+
 const slides = () => [...deck.value.children]
 const go = (i) => {
   const list = slides()
@@ -74,52 +76,28 @@ onBeforeUnmount(() => { observer?.disconnect(); clearTimeout(nudgeTimer); remove
 </script>
 
 <template>
-  <div class="wrap">
+  <div class="relative">
     <main
-      ref="deck" class="deck" :class="{ nudge, dragging }"
+      ref="deck"
+      class="flex h-[min(100svh,820px)] overflow-x-auto [scrollbar-width:none] *:shrink-0 *:basis-full *:snap-start [&::-webkit-scrollbar]:hidden"
+      :class="[
+        // Tijdens het slepen staat snap uit, anders springt het deck bij elke muisbeweging terug.
+        dragging ? 'cursor-grabbing snap-none' : 'snap-x snap-mandatory pointer-fine:cursor-grab',
+        { '*:animate-peek': nudge },
+      ]"
       @animationend="nudge = false"
       @pointerdown="onPointerDown" @pointermove="onPointerMove" @pointerup="onPointerUp" @pointercancel="onPointerUp"
     ><slot /></main>
-    <nav>
-      <button aria-label="Vorige" :disabled="current === 0" @click="go(current - 1)">←</button>
-      <div class="dots">
-        <button v-for="i in count" :key="i" :class="{ on: i - 1 <= current }" :aria-label="`Ga naar kaart ${i}`" @click="go(i - 1)" />
+    <nav class="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-2.5 px-[clamp(16px,4vw,40px)] py-3.5">
+      <button :class="arrow" aria-label="Vorige" :disabled="current === 0" @click="go(current - 1)">←</button>
+      <div class="flex flex-1 justify-center gap-1.5">
+        <button
+          v-for="i in count" :key="i"
+          class="pointer-events-auto grid h-5.5 max-w-11 flex-1 cursor-pointer place-items-center focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
+          :aria-label="`Ga naar kaart ${i}`" @click="go(i - 1)"
+        ><span class="h-[5px] w-full" :class="i - 1 <= current ? 'bg-black' : 'bg-black/33'" /></button>
       </div>
-      <button aria-label="Volgende" :disabled="current === count - 1" @click="go(current + 1)">→</button>
+      <button :class="arrow" aria-label="Volgende" :disabled="current === count - 1" @click="go(current + 1)">→</button>
     </nav>
   </div>
 </template>
-
-<style scoped>
-.wrap { position: relative; }
-.deck {
-  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
-  height: min(100svh, 820px);
-}
-.deck::-webkit-scrollbar { display: none; }
-@media (pointer: fine) { .deck { cursor: grab; } }
-.deck.dragging { scroll-snap-type: none; cursor: grabbing; }
-.deck > :deep(*) { flex: 0 0 100%; scroll-snap-align: start; }
-.nudge > :deep(*) { animation: peek 1.6s cubic-bezier(0.3, 0, 0.2, 1); }
-@keyframes peek {
-  0%, 50%, 100% { transform: none; }
-  25% { transform: translateX(-64px); }
-  70% { transform: translateX(-24px); }
-}
-nav {
-  position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 10px;
-  padding: 14px clamp(16px, 4vw, 40px); pointer-events: none;
-}
-nav > button {
-  pointer-events: auto; width: 48px; height: 48px; border-radius: 50%; border: 0;
-  background: #000c; color: #fff; font: 800 20px var(--font); cursor: pointer;
-}
-nav > button:disabled { opacity: 0.35; cursor: default; }
-nav button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
-.dots { flex: 1; display: flex; gap: 6px; justify-content: center; }
-.dots button {
-  pointer-events: auto; height: 22px; flex: 1; max-width: 44px; border: 0; padding: 0; cursor: pointer;
-  background: linear-gradient(#0005, #0005) center / 100% 5px no-repeat;
-}
-.dots button.on { background-image: linear-gradient(#000, #000); }
-</style>

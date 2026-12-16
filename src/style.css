@@ -1,44 +1,64 @@
-:root {
-  color-scheme: dark;
-  --ink: #fff;
-  --dark: #121212;
-  --green: #1ed760;
-  --pink: #f573a0;
-  --blue: #2d46b9;
-  --lime: #cdf564;
-  --orange: #ff6437;
-  --yellow: #ffd23f;
-  --font: "Bricolage Grotesque", system-ui, sans-serif;
+@import "tailwindcss";
+
+/* SlideDeck zet .in op de kaart die in beeld is; in-view:… start daar animaties en overgangen. */
+@custom-variant in-view (:where(.in) &);
+
+@theme {
+  --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
+  --breakpoint-xs: 35rem; /* 560px: grens tussen telefoon en de rest */
+
+  --color-ink: #0b0b0b;
+  --color-dark: #121212;
+  --color-green: #1ed760;
+  --color-pink: #f573a0;
+  --color-blue: #2d46b9;
+  --color-lime: #cdf564;
+  --color-orange: #ff6437;
+  --color-yellow: #ffd23f;
+  --color-muted: #b3b3b3;
+  --color-line: #3a3a3a;
+  --color-field: #242424;
+  --color-row: #1c1c1c;
+
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --animate-drift: drift 17s ease-in-out infinite;
+  --animate-peek: peek 1.6s cubic-bezier(0.3, 0, 0.2, 1);
+
+  @keyframes drift {
+    0%, 100% { transform: none; }
+    33% { transform: translate(2.5vmin, -3vmin) scale(1.04); }
+    66% { transform: translate(-3vmin, 2vmin) scale(0.97); }
+  }
+  /* Nudge op de eerste kaart: kort naar links zodat de volgende kaart piept. */
+  @keyframes peek {
+    0%, 50%, 100% { transform: none; }
+    25% { transform: translateX(-64px); }
+    70% { transform: translateX(-24px); }
+  }
 }
-* { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--dark);
-  color: var(--ink);
-  font: 16px/1.45 var(--font);
-  overflow-x: clip;
+
+@layer base {
+  * { min-width: 0; }
+  html { color-scheme: dark; scroll-behavior: smooth; }
+  body { background: var(--color-dark); color: #fff; line-height: 1.45; overflow-x: clip; }
+  h1, h2, h3 { font-weight: 800; line-height: 1.02; letter-spacing: -0.03em; }
+  h2 { font-size: clamp(28px, 5vw, 44px); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
 }
-h1, h2, h3 { font-weight: 900; line-height: 1.02; letter-spacing: -0.03em; margin: 0; }
-h2 { font-size: clamp(28px, 5vw, 44px); }
-p { margin: 0; }
-.k { font-size: 15px; font-weight: 600; opacity: 0.85; }
-.big { font-size: clamp(64px, 16vw, 170px); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em; }
-.lead { font-size: clamp(17px, 2.4vw, 22px); max-width: 640px; }
-.blob {
-  position: absolute; border-radius: 50%; z-index: 0; pointer-events: none;
-  animation: drift 17s ease-in-out infinite; will-change: transform;
-}
-/* Tweede bol op een kaart: ander tempo en startpunt, zodat ze niet synchroon bewegen. */
-.blob + .blob { animation-duration: 23s; animation-delay: -9s; animation-direction: reverse; }
-/* Alleen de kaart in beeld (class .in via SlideDeck) beweegt. */
-section:not(.in) .blob { animation-play-state: paused; }
-@keyframes drift {
-  0%, 100% { transform: none; }
-  33% { transform: translate(2.5vmin, -3vmin) scale(1.04); }
-  66% { transform: translate(-3vmin, 2vmin) scale(0.97); }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  html { scroll-behavior: auto; }
+
+/* Decoratieve bollen. Ze drijven langzaam, alleen op de kaart in beeld. */
+@utility blob {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  will-change: transform;
+  animation: var(--animate-drift);
+  /* Tweede bol op een kaart: ander tempo en startpunt, zodat ze niet synchroon bewegen. */
+  & + & { animation-duration: 23s; animation-delay: -9s; animation-direction: reverse; }
+  :where(section:not(.in)) & { animation-play-state: paused; }
 }

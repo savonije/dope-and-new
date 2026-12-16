@@ -4,7 +4,7 @@ Wrapped-achtig jaaroverzicht van de gedeelde Spotify-playlist
 "✨ DOPE & NEW // 2026 ✨" (eigenaar Kevin, 9 saves):
 https://open.spotify.com/playlist/16DlhbHwuDznIiZB628cBd
 
-Vue 3 + Vite, statische site, bedoeld voor GitHub Pages. Taal van de site: Nederlands.
+Vue 3 + Vite + Tailwind CSS v4, statische site, bedoeld voor GitHub Pages. Taal van de site: Nederlands.
 
 ## Status (16 december 2026)
 
@@ -43,8 +43,16 @@ src/
     Bars.vue           # geanimeerde horizontale balken ([label, n]), gebruikt door Genre- en PersonSlide
     TrackList.vue      # tabel met zoeken, filter op persoon/genre, sorteren
     slides/            # Intro, Time, Genre, Artist, Share, Person (×7), Timeline, Record, Outro
-  style.css            # globale tokens (--green, --pink, --blue, --lime, --orange, --yellow), font Bricolage Grotesque via `--font` (400–800)
+  style.css            # Tailwind: @theme (kleuren bg-green/pink/blue/lime/orange/yellow/ink/dark, font Bricolage Grotesque,
+                       # breakpoint xs = 560px, keyframes drift/peek), variant in-view:, utility blob, base-stijlen voor h1–h3
 ```
+
+## Styling
+
+- Alles is Tailwind-utilities in de templates; er zijn geen `<style>`-blokken.
+- `in-view:` geldt binnen de kaart die in beeld is (SlideDeck zet daar class `in`). Zo starten de balk- en onthulanimaties.
+- Gebruik voor tekst pixelmaten (`text-[14px]`) in plaats van `text-sm`/`text-xl`: die presets zetten ook een eigen
+  regelhoogte, terwijl de layout rekent met de overgeërfde 1,45. Kleine verschillen tellen op mobiel op, waar elke kaart zonder scrollen moet passen.
 
 ## Dataschema `tracks.json`
 

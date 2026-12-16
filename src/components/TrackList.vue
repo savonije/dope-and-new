@@ -3,7 +3,7 @@ import { ref, computed } from 'vue'
 import { fmtDuration, fmtDate } from '../stats'
 import contributors from '../data/contributors.json'
 
-const props = defineProps({ s: Object })
+const { s } = defineProps({ s: Object })
 const q = ref('')
 const who = ref('')
 const genre = ref('')
@@ -19,10 +19,13 @@ const cols = [
   ['addedAt', 'Datum'],
   ['duration', 'Duur'],
 ]
+// Genre en datum vallen op smalle schermen weg.
+const narrowHidden = (k) => (k === 'genre' || k === 'addedAt') && 'max-sm:hidden'
+const field = 'min-h-11 rounded-full border border-line bg-field px-4 py-[11px] text-white focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-green'
 
 const rows = computed(() => {
   const needle = q.value.trim().toLowerCase()
-  const list = props.s.tracks.filter(
+  const list = s.tracks.filter(
     (t) =>
       (!who.value || t.addedBy === who.value) &&
       (!genre.value || t.genre === genre.value) &&
@@ -42,70 +45,52 @@ const sortBy = (k) => {
 </script>
 
 <template>
-  <section id="nummers" class="list">
+  <section id="nummers" class="mx-auto grid max-w-310 gap-4 px-[clamp(20px,6vw,72px)] pt-16 pb-6">
     <h2>Alle {{ s.total }} nummers</h2>
-    <div class="filters">
-      <input v-model="q" type="search" placeholder="Zoek op titel of artiest" aria-label="Zoeken" />
-      <select v-model="who" aria-label="Toegevoegd door">
+    <div class="flex flex-wrap gap-2.5">
+      <input v-model="q" type="search" placeholder="Zoek op titel of artiest" aria-label="Zoeken" :class="field" class="flex-[1_1_240px]" />
+      <select v-model="who" aria-label="Toegevoegd door" :class="field">
         <option value="">Iedereen</option>
         <option v-for="p in s.profiles" :key="p.name" :value="p.name">{{ p.label }} ({{ p.count }})</option>
       </select>
-      <select v-model="genre" aria-label="Genre">
+      <select v-model="genre" aria-label="Genre" :class="field">
         <option value="">Alle genres</option>
         <option v-for="[g, n] in s.genres" :key="g" :value="g">{{ g }} ({{ n }})</option>
       </select>
     </div>
-    <p class="k">{{ rows.length }} nummers</p>
-    <div class="scroll">
-      <table>
+    <p class="text-[15px] font-semibold opacity-85">{{ rows.length }} nummers</p>
+    <div class="overflow-x-auto">
+      <table class="w-full border-collapse text-[15px] [&_td]:border-b [&_td]:border-field [&_td]:px-2 [&_td]:py-[9px] [&_td]:align-top">
         <thead>
           <tr>
-            <th v-for="[k, l] in cols" :key="k" :aria-sort="sortKey === k ? (asc ? 'ascending' : 'descending') : 'none'">
-              <button @click="sortBy(k)">{{ l }}<span v-if="sortKey === k">{{ asc ? ' ↑' : ' ↓' }}</span></button>
+            <th
+              v-for="[k, l] in cols" :key="k" class="border-b border-line text-start" :class="narrowHidden(k)"
+              :aria-sort="sortKey === k ? (asc ? 'ascending' : 'descending') : 'none'"
+            >
+              <button
+                class="min-h-11 cursor-pointer px-2 py-2.5 text-[13px] font-semibold text-muted focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-green"
+                @click="sortBy(k)"
+              >{{ l }}<span v-if="sortKey === k">{{ asc ? ' ↑' : ' ↓' }}</span></button>
             </th>
           </tr>
         </thead>
         <tbody>
-          <tr v-for="t in rows" :key="t.pos">
-            <td class="num">{{ t.pos }}</td>
+          <tr v-for="t in rows" :key="t.pos" class="hover:bg-row">
+            <td class="text-muted tabular-nums">{{ t.pos }}</td>
             <td>
-              <b>{{ t.title }}</b><span v-if="t.explicit" class="e" title="Explicit">E</span>
-              <small>{{ t.artists.join(', ') }}</small>
+              <b>{{ t.title }}</b>
+              <span v-if="t.explicit" class="ms-1.5 inline-block rounded-[2px] bg-muted px-1 align-[2px] text-[10px] font-extrabold text-dark" title="Explicit">E</span>
+              <small class="block text-[13px] text-muted">{{ t.artists.join(', ') }}</small>
             </td>
-            <td>{{ t.genre }}</td>
+            <td :class="narrowHidden('genre')">{{ t.genre }}</td>
             <td>
-              <i class="dot" :style="{ background: contributors[t.addedBy]?.color }" />{{ label(t.addedBy) }}
+              <i class="me-[7px] inline-block size-[9px] rounded-full" :style="{ background: contributors[t.addedBy]?.color }" />{{ label(t.addedBy) }}
             </td>
-            <td class="nowrap">{{ t.approxDate ? '± ' : '' }}{{ fmtDate(t.addedAt) }}</td>
-            <td class="num">{{ fmtDuration(t.duration) }}</td>
+            <td class="whitespace-nowrap" :class="narrowHidden('addedAt')">{{ t.approxDate ? '± ' : '' }}{{ fmtDate(t.addedAt) }}</td>
+            <td class="text-muted tabular-nums">{{ fmtDuration(t.duration) }}</td>
           </tr>
         </tbody>
       </table>
     </div>
   </section>
 </template>
-
-<style scoped>
-.list { padding: 64px clamp(20px, 6vw, 72px) 24px; max-width: 1240px; margin: 0 auto; display: grid; gap: 16px; }
-.filters { display: flex; flex-wrap: wrap; gap: 10px; }
-input, select {
-  font: 16px var(--font); color: #fff; background: #242424; border: 1px solid #3a3a3a;
-  border-radius: 99px; padding: 11px 16px; min-height: 44px;
-}
-input { flex: 1 1 240px; }
-input:focus-visible, select:focus-visible, th button:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
-.scroll { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-th { text-align: start; border-bottom: 1px solid #3a3a3a; }
-th button { background: none; border: 0; color: #b3b3b3; font: 600 13px var(--font); padding: 10px 8px; cursor: pointer; min-height: 44px; }
-td { padding: 9px 8px; border-bottom: 1px solid #242424; vertical-align: top; }
-tbody tr:hover { background: #1c1c1c; }
-td small { display: block; color: #b3b3b3; font-size: 13px; }
-.num { font-variant-numeric: tabular-nums; color: #b3b3b3; }
-.nowrap { white-space: nowrap; }
-.e { display: inline-block; margin-inline-start: 6px; font-size: 10px; font-weight: 800; background: #b3b3b3; color: #121212; border-radius: 2px; padding: 0 4px; vertical-align: 2px; }
-.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-inline-end: 7px; }
-@media (max-width: 640px) {
-  thead th:nth-child(3), tbody td:nth-child(3), thead th:nth-child(5), tbody td:nth-child(5) { display: none; }
-}
-</style>

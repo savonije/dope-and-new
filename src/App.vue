@@ -23,17 +23,12 @@ const slides = [IntroSlide, TimeSlide, GenreSlide, ArtistSlide, ShareSlide, ...s
     <component :is="slide" v-for="([slide, p], i) in slides" :key="i" :s="stats" :p="p" />
   </SlideDeck>
   <TrackList :s="stats" />
-  <footer class="foot">
+  <footer class="px-[clamp(20px,6vw,72px)] pt-8 pb-12 text-[14px] opacity-70">
     <p>
       Gemaakt van de playlist
-      <a :href="stats.playlist.url">{{ stats.playlist.name }}</a>,
+      <a class="text-green underline" :href="stats.playlist.url">{{ stats.playlist.name }}</a>,
       stand van {{ stats.playlist.snapshot.split('-').reverse().join('-') }}.
       Genres zijn handmatig ingedeeld per artiest.
     </p>
   </footer>
 </template>
-
-<style scoped>
-.foot { padding: 32px clamp(20px, 6vw, 72px) 48px; font-size: 14px; opacity: 0.7; }
-.foot a { color: var(--green); }
-</style>

@@ -1,28 +1,27 @@
 <script setup>
 import Slide from '../Slide.vue'
-const props = defineProps({ s: Object })
-const peak = props.s.peakMonth
+const { s } = defineProps({ s: Object })
+const peak = s.peakMonth
 const max = peak.count
 </script>
 
 <template>
-  <Slide bg="var(--blue)">
-    <p class="k">Nummers toegevoegd per maand</p>
+  <Slide bg="var(--color-blue)">
+    <p class="text-[15px] font-semibold opacity-85">Nummers toegevoegd per maand</p>
     <h2>{{ peak.label === 'nov' ? 'November' : peak.label }} ging los: {{ peak.count }} nummers</h2>
-    <div class="tl">
-      <div v-for="(m, i) in s.months" :key="m.key" :class="{ pk: m.key === peak.key }">
-        <span>{{ m.count }}</span><b :style="{ height: (m.count / max) * 80 + '%', '--i': i }" />{{ m.label }}
+    <div class="flex h-[min(36vh,260px)] w-full items-end gap-[clamp(4px,1vw,10px)]">
+      <div
+        v-for="(m, i) in s.months" :key="m.key"
+        class="flex h-full flex-1 flex-col items-center justify-end gap-1.5 text-[12px] font-semibold whitespace-nowrap"
+      >
+        <span class="text-[14px] font-extrabold">{{ m.count }}</span>
+        <b
+          class="block w-full origin-bottom scale-y-0 rounded-t in-view:scale-y-100 in-view:transition-transform in-view:duration-800 in-view:ease-snappy"
+          :class="m.key === peak.key ? 'bg-orange' : 'bg-lime'"
+          :style="{ height: (m.count / max) * 80 + '%', transitionDelay: `${150 + i * 45}ms` }"
+        />{{ m.label }}
       </div>
     </div>
-    <p class="lead">Rond half november kwamen er binnen een week 17 nummers bij, 14 daarvan van Stefan. De zomer was stiller, met een dip in september.</p>
+    <p class="max-w-160 text-[clamp(17px,2.4vw,22px)]">Rond half november kwamen er binnen een week 17 nummers bij, 14 daarvan van Stefan. De zomer was stiller, met een dip in september.</p>
   </Slide>
 </template>
-
-<style scoped>
-.tl { display: flex; align-items: flex-end; gap: clamp(4px, 1vw, 10px); height: min(36vh, 260px); width: 100%; }
-.tl div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 6px; font-size: 12px; font-weight: 600; white-space: nowrap; }
-.tl b { display: block; width: 100%; background: var(--lime); border-radius: 4px 4px 0 0; transform: scaleY(0); transform-origin: bottom; }
-.in .tl b { transform: none; transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) calc(0.15s + var(--i) * 45ms); }
-.tl .pk b { background: var(--orange); }
-.tl span { font-weight: 800; font-size: 14px; }
-</style>

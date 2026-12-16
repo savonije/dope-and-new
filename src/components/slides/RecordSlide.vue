@@ -1,37 +1,28 @@
 <script setup>
 import Slide from '../Slide.vue'
 import { fmtDuration, fmtDate } from '../../stats'
-const props = defineProps({ s: Object })
-const pct = (n) => Math.round((n / props.s.total) * 100)
-const [day, dayCount] = props.s.busiestDay
+const { s } = defineProps({ s: Object })
+const pct = (n) => Math.round((n / s.total) * 100)
+const [day, dayCount] = s.busiestDay
 const records = [
-  [fmtDuration(props.s.longest.duration), `Langste nummer: ${props.s.longest.title} van ${props.s.longest.artists[0]}`],
-  [fmtDuration(props.s.shortest.duration), `Kortste nummer: een blues-oudje van ${props.s.shortest.artists[0]}`],
-  [props.s.collabs, `nummers zijn samenwerkingen of features (${pct(props.s.collabs)}%)`],
-  [props.s.oneTimers, `van de ${props.s.uniqueArtists} artiesten komen maar één keer voor`],
-  [props.s.explicit, `nummers met explicit-label (${pct(props.s.explicit)}%)`],
+  [fmtDuration(s.longest.duration), `Langste nummer: ${s.longest.title} van ${s.longest.artists[0]}`],
+  [fmtDuration(s.shortest.duration), `Kortste nummer: een blues-oudje van ${s.shortest.artists[0]}`],
+  [s.collabs, `nummers zijn samenwerkingen of features (${pct(s.collabs)}%)`],
+  [s.oneTimers, `van de ${s.uniqueArtists} artiesten komen maar één keer voor`],
+  [s.explicit, `nummers met explicit-label (${pct(s.explicit)}%)`],
   [dayCount, `nummers op één dag, ${fmtDate(day)}: de drukste dag van het jaar`],
 ]
 </script>
 
 <template>
-  <Slide bg="var(--yellow)" ink="#1a1200">
-    <p class="k">Records</p>
+  <Slide bg="var(--color-yellow)" ink="#1a1200">
+    <p class="text-[15px] font-semibold opacity-85">Records</p>
     <h2>De gekke cijfers</h2>
-    <div class="rec">
-      <div v-for="[n, txt] in records" :key="txt"><b>{{ n }}</b><p>{{ txt }}</p></div>
+    <div class="grid w-full grid-cols-2 gap-x-4 gap-y-3.5 xs:grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] xs:gap-x-7 xs:gap-y-4.5">
+      <div v-for="[n, txt] in records" :key="txt" class="border-t-2 pt-1.5 xs:border-t-3 xs:pt-2.5">
+        <b class="block text-[clamp(34px,6vw,56px)] leading-none font-extrabold tracking-[-0.03em]">{{ n }}</b>
+        <p class="mt-1 text-[13px] leading-[1.3] xs:mt-1.5 xs:text-[15px] xs:leading-[1.45]">{{ txt }}</p>
+      </div>
     </div>
   </Slide>
 </template>
-
-<style scoped>
-.rec { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 18px 28px; width: 100%; }
-.rec div { border-top: 3px solid currentColor; padding-top: 10px; }
-.rec b { display: block; font-size: clamp(34px, 6vw, 56px); font-weight: 900; line-height: 1; letter-spacing: -0.03em; }
-.rec p { font-size: 15px; margin-top: 6px; }
-@media (max-width: 560px) {
-  .rec { grid-template-columns: 1fr 1fr; gap: 14px 16px; }
-  .rec div { border-top-width: 2px; padding-top: 6px; }
-  .rec p { font-size: 13px; line-height: 1.3; margin-top: 4px; }
-}
-</style>
