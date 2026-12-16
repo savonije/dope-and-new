@@ -4,6 +4,7 @@ import { ref, onMounted, onBeforeUnmount } from 'vue'
 const deck = ref(null)
 const current = ref(0)
 const count = ref(0)
+const ink = ref('')
 const nudge = ref(false)
 const dragging = ref(false)
 let observer
@@ -60,7 +61,7 @@ onMounted(() => {
     (entries) => entries.forEach((e) => {
       const on = e.intersectionRatio >= 0.6
       e.target.classList.toggle('in', on)
-      if (on) current.value = list.indexOf(e.target)
+      if (on) { current.value = list.indexOf(e.target); ink.value = getComputedStyle(e.target).color }
     }),
     { root: deck.value, threshold: 0.6 },
   )
@@ -86,14 +87,14 @@ onBeforeUnmount(() => { observer?.disconnect(); clearTimeout(nudgeTimer); remove
     <p class="pointer-events-none absolute top-3.5 right-[clamp(16px,4vw,40px)] rounded-full bg-black/80 px-3 py-1 text-[14px] font-extrabold text-white tabular-nums">
       {{ current + 1 }}/{{ count }}
     </p>
-    <nav class="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-2.5 px-[clamp(16px,4vw,40px)] py-3.5">
+    <nav :style="{ color: ink }" class="pointer-events-none absolute inset-x-0 bottom-0 flex items-center gap-2.5 px-[clamp(16px,4vw,40px)] py-3.5">
       <button :class="arrow" aria-label="Vorige" :disabled="current === 0" @click="go(current - 1)">←</button>
       <div class="flex flex-1 justify-center gap-1.5">
         <button
           v-for="i in count" :key="i"
           class="pointer-events-auto grid h-5.5 max-w-11 flex-1 cursor-pointer place-items-center focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
           :aria-label="`Ga naar kaart ${i}`" @click="go(i - 1)"
-        ><span class="h-[5px] w-full" :class="i - 1 <= current ? 'bg-black' : 'bg-black/33'" /></button>
+        ><span class="h-[5px] w-full" :class="i - 1 <= current ? 'bg-current' : 'bg-current/33'" /></button>
       </div>
       <button :class="arrow" aria-label="Volgende" :disabled="current === count - 1" @click="go(current + 1)">→</button>
     </nav>

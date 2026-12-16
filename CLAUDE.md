@@ -40,7 +40,7 @@ src/
   components/
     SlideDeck.vue      # horizontale scroll-snap deck, pijltoetsen, voortgangsbolletjes; zet class `in` op de kaart in beeld (start animaties); na 5 s op kaart 1 een "peek"-nudge; slepen met de muis op desktop
     Slide.vue          # wrapper per kaart (props bg, ink; slot #deco voor blobs, afgeknipt zodat de kaart niet horizontaal scrollt)
-    Bars.vue           # geanimeerde horizontale balken ([label, n]), gebruikt door Genre- en PersonSlide
+    Bars.vue           # geanimeerde horizontale balken ([label, n] of [label, n, parts] met parts = [{ label, color, n }] voor een opgedeelde balk), gebruikt door Genre- en PersonSlide
     TrackList.vue      # tabel met zoeken, filter op persoon/genre, sorteren
     slides/            # Intro, Time, Genre, Artist, Share, Person (×7), Timeline, Record, Outro
   style.css            # Tailwind: @theme (kleuren bg-green/pink/blue/lime/orange/yellow/ink/dark, font Bricolage Grotesque,
