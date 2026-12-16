@@ -10,6 +10,7 @@ const m = Math.floor((s.totalSec % 3600) / 60)
   <Slide bg="var(--color-blue)">
     <template #deco>
       <div class="blob -bottom-[25vmin] -left-[20vmin] size-[60vmin] bg-pink" />
+      <div class="blob -top-[12vmin] -right-[14vmin] size-[48vmin] bg-lime" />
     </template>
     <p class="text-[15px] font-semibold opacity-85">Alles achter elkaar afspelen duurt</p>
     <div class="text-[clamp(64px,16vw,170px)] leading-[0.9] font-extrabold tracking-[-0.04em]">{{ h }} u {{ String(m).padStart(2, '0') }}</div>
