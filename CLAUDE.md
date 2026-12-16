@@ -85,8 +85,8 @@ src/
   "4 weeks ago" → 18 nov, "3 weeks ago" → 25 nov, "2 weeks ago" → 2 dec, "6/5/4 days ago" → 10/11/12 dec.
   Pos 161 ("4 hours ago") is exact (16 dec). Maandtotalen kloppen, de dag niet.
   `stats.js` sluit `approxDate`-nummers uit bij "drukste dag".
-- **Naamconflict:** de Nederlandse rapper Kevin heet in de data `"Kevin (rapper)"`, om hem te onderscheiden
-  van bijdrager/eigenaar `"Kevin"`. Alle 8 nummers van de rapper zijn toegevoegd door Stefan en Rob.
+- **Naamgelijkenis:** de Nederlandse rapper Kevin heet in de data gewoon `"Kevin"`, net als bijdrager/eigenaar `"Kevin"`.
+  Dat botst niet: artiesten (`artists`) en bijdragers (`addedBy`) worden nergens door elkaar gebruikt. Alle 8 nummers van de rapper zijn toegevoegd door Stefan en Rob.
 - "Ye" en "Kanye West" stonden in Spotify als twee artiesten op dezelfde nummers; in de data staat alleen "Ye".
   "Grand Theft Auto VI" (als artiest bij pos 148) is weggelaten.
 - Weergavenamen in `contributors.json`: `wilnoordhof` → "wilnoordhof", `bartwestera86` → "Bart",
@@ -113,7 +113,7 @@ Genre wijzigen = alleen het veld `genre` in `tracks.json` aanpassen.
 
 160 nummers · 8 u 24 min · gem. 3:09 · 249 unieke artiesten (219 één keer) · 99 samenwerkingen ·
 34 explicit. Bijdragers: Kevin 63, Stefan 49, wilnoordhof 34, Rob 7, Lorenz 5, Bart 1, Andy 1.
-Top-artiesten: Kevin (rapper) 8, Tame Impala 4, Kybba 4, Coone/Gorillaz/Skrillex 3.
+Top-artiesten: Kevin 8, Tame Impala 4, Kybba 4, Coone/Gorillaz/Skrillex 3.
 Piekmaand november (32). Drukste exacte dag: 4 jan 2026 (9).
 
 ## Teksten die NIET uit de data komen
@@ -124,7 +124,7 @@ Als de data verandert, kloppen deze mogelijk niet meer:
 - `ShareSlide.vue`: "zit hem op de hielen".
 - `RecordSlide.vue`: "een blues-oudje van" bij het kortste nummer.
 - `OutroSlide.vue`: kop "Van gabber tot Gorillaz."
-- `ArtistSlide.vue`: de plot twist toont alleen als bijdrager "Kevin" geen nummer van "Kevin (rapper)" toevoegde.
+- `ArtistSlide.vue`: de plot twist toont alleen als bijdrager "Kevin" geen nummer van artiest "Kevin" toevoegde.
 - `ArtistSlide.vue`: de albumhoes bij #1 komt uit de map `covers` (artiestnaam → afbeelding); een nieuwe #1 zonder entry toont geen hoes.
 - Persona's in `contributors.json` zijn handmatig gekozen.
 
@@ -152,7 +152,7 @@ for (let i = 0; i < 90; i++) { grab(); sc.scrollTop += 350; await new Promise(r 
 grab(); copy(JSON.stringify(Object.values(rows).sort((a, b) => a.pos - b.pos)))
 ```
 
-Daarna omzetten naar het schema hierboven: datum parsen, duur naar seconden, `Kevin` (artiest) → `Kevin (rapper)`,
+Daarna omzetten naar het schema hierboven: datum parsen, duur naar seconden, `Kevin` (artiest) blijft `Kevin`,
 `genre` en `approxDate` toevoegen. Bestaande genres per titel+artiest hergebruiken.
 De Spotify-DOM (testids, aria-labels) kan veranderen; controleer daarom eerst of het aantal rijen gelijk is aan het aantal nummers in de playlist.
 

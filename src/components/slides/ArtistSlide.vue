@@ -7,11 +7,9 @@ const step = 180
 const delay = (i) => `${200 + (top.length - 1 - i) * step + (i === 0 ? 250 : 0)}ms`
 const coverDelay = `${200 + top.length * step + 700}ms`
 const twistDelay = `${200 + top.length * step + 1300}ms`
-const covers = { 'Kevin (rapper)': 'kevin-de-gier.webp' }
+const covers = { Kevin: 'kevin-de-gier.webp' }
 const cover = covers[top[0][0]]
-const [name, note] = top[0][0].match(/^(.*?)(?: \((.*)\))?$/).slice(1)
-const count = 'text-[15px] font-semibold tracking-normal opacity-80'
-const kevinAdders = [...new Set(s.tracks.filter((t) => t.artists.includes('Kevin (rapper)')).map((t) => t.addedBy))]
+const kevinAdders = [...new Set(s.tracks.filter((t) => t.artists.includes('Kevin')).map((t) => t.addedBy))]
 </script>
 
 <template>
@@ -35,8 +33,7 @@ const kevinAdders = [...new Set(s.tracks.filter((t) => t.artists.includes('Kevin
         :style="{ '--d': delay(i) }"
       >
         <span class="shrink-0 text-[0.55em] opacity-60" :class="i === 0 ? 'w-[0.8em]' : 'w-[1.4em]'">{{ i + 1 }}</span>
-        <span v-if="i === 0">{{ name }}<small :class="count" class="mt-1.5 block">{{ note ? `${note} · ` : '' }}{{ n }} nummers</small></span>
-        <template v-else>{{ a }}<small :class="count">{{ n }} nummers</small></template>
+        {{ a }}<small class="text-[15px] font-semibold tracking-normal opacity-80">{{ n }} nummers</small>
       </li>
     </ol>
     <p
