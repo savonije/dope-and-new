@@ -24,8 +24,12 @@ const facts = [
       <div class="@container col-start-1 row-start-2">
         <h2
           class="text-[min(11rem,calc(100cqi/(max(var(--len),6)*0.6)))] leading-[0.9] tracking-[-0.04em]"
-          :style="{ '--len': p.label.length }"
-        >{{ p.label }}</h2>
+          :style="{ '--len': p.label.length }" :aria-label="p.label"
+        ><span aria-hidden="true"><span
+          v-for="(ch, i) in p.label" :key="i"
+          class="font-normal in-view:font-extrabold in-view:transition-[font-weight] in-view:delay-(--d) in-view:duration-500 in-view:ease-snappy"
+          :style="{ '--d': `${250 + i * 60}ms` }"
+        >{{ ch }}</span></span></h2>
       </div>
       <p class="col-span-2 row-start-3 -mt-1 text-[20px] font-normal xs:-mt-2 xs:text-[clamp(22px,3.6vw,34px)] md:col-span-1">{{ p.persona }}</p>
       <div

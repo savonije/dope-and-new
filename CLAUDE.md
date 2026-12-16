@@ -44,13 +44,15 @@ src/
     TrackList.vue      # tabel met zoeken, filter op persoon/genre, sorteren
     slides/            # Intro, Time, Genre, Artist, Share, Person (×7), Timeline, Record, Outro
   style.css            # Tailwind: @theme (kleuren bg-green/pink/blue/lime/orange/yellow/ink/dark, font Bricolage Grotesque,
-                       # breakpoint xs = 560px, keyframes drift/peek), variant in-view:, utility blob, base-stijlen voor h1–h3
+                       # breakpoint xs = 560px, keyframes drift/peek/turn/playhead), variant in-view:, utility blob, base-stijlen voor h1–h3
 ```
 
 ## Styling
 
 - Alles is Tailwind-utilities in de templates; er zijn geen `<style>`-blokken.
 - `in-view:` geldt binnen de kaart die in beeld is (SlideDeck zet daar class `in`). Zo starten de balk- en onthulanimaties.
+- Vertraging per element via `--d` en `in-view:delay-(--d)`, niet via een inline `transitionDelay`: die geldt ook bij het
+  verlaten van de kaart, waardoor het terugzetten wacht en de data blijft staan als je snel terugswipet.
 - Gebruik voor tekst pixelmaten (`text-[14px]`) in plaats van `text-sm`/`text-xl`: die presets zetten ook een eigen
   regelhoogte, terwijl de layout rekent met de overgeërfde 1,45. Kleine verschillen tellen op mobiel op, waar elke kaart zonder scrollen moet passen.
 
@@ -115,7 +117,7 @@ Piekmaand november (32). Drukste exacte dag: 4 jan 2026 (9).
 ## Teksten die NIET uit de data komen
 
 Als de data verandert, kloppen deze mogelijk niet meer:
-- `TimelineSlide.vue`: zin over "half november 17 nummers, 14 van Stefan" en "dip in september"; de kop gaat ervan uit dat de piek in november valt.
+- `TimelineSlide.vue`: "tot die ene week in november" en de kop gaan ervan uit dat de piek in november valt (aantallen en naam bij de piekweek komen wel uit de data).
 - `GenreSlide.vue`: kop "… wint, nipt. … zit erop." (namen komen uit de data, "nipt" niet).
 - `ShareSlide.vue`: "zit hem op de hielen".
 - `RecordSlide.vue`: "een blues-oudje van" bij het kortste nummer.

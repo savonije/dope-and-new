@@ -3,7 +3,7 @@ import Slide from '../Slide.vue'
 import { imgUrl } from '../../stats'
 const { s } = defineProps({ s: Object })
 const hours = (s.totalSec / 3600).toFixed(1).replace('.', ',')
-const pill = 'rounded-full px-5.5 py-3.5 font-extrabold'
+const pill = 'rounded-full px-5.5 py-3.5 font-extrabold whitespace-nowrap'
 </script>
 
 <template>
@@ -19,13 +19,20 @@ const pill = 'rounded-full px-5.5 py-3.5 font-extrabold'
     </p>
     <div class="flex flex-wrap items-center gap-3.5">
       <a
-        class="group flex items-center gap-4 rounded-[10px] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
+        class="group flex flex-wrap items-center gap-4 rounded-[10px] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
         :href="s.playlist.nextUrl"
       >
-        <img
-          v-if="s.playlist.nextCover" :src="imgUrl(s.playlist.nextCover)" alt=""
-          class="aspect-square w-[clamp(96px,22vw,150px)] -rotate-3 rounded-md object-cover shadow-[0_12px_30px_#0005] transition-transform duration-200 group-hover:rotate-0"
-        />
+        <span v-if="s.playlist.nextCover" class="relative me-[clamp(53px,12.1vw,83px)] size-[clamp(96px,22vw,150px)] shrink-0">
+          <span
+            class="absolute inset-[4%] grid place-items-center rounded-full bg-[repeating-radial-gradient(circle,#0b0b0b_0_2px,#1d1d1d_2px_4px)] shadow-[0_8px_24px_#0006] in-view:translate-x-[60%] in-view:animate-turn in-view:transition-[translate] in-view:delay-300 in-view:duration-900 in-view:ease-snappy"
+          >
+            <img :src="imgUrl(s.playlist.nextCover)" alt="" class="size-[38%] rounded-full object-cover" />
+          </span>
+          <img
+            :src="imgUrl(s.playlist.nextCover)" alt=""
+            class="relative size-full -rotate-3 rounded-md object-cover shadow-[0_12px_30px_#0005] transition-transform duration-200 group-hover:rotate-0"
+          />
+        </span>
         <span :class="pill" class="bg-ink text-white">Open de {{ s.playlist.year + 1 }}-playlist</span>
       </a>
       <a

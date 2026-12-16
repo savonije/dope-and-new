@@ -2,6 +2,9 @@
 import Slide from '../Slide.vue'
 const { s } = defineProps({ s: Object })
 const top = s.artists.slice(0, 6)
+const step = 180
+const delay = (i) => `${200 + (top.length - 1 - i) * step + (i === 0 ? 250 : 0)}ms`
+const twistDelay = `${200 + top.length * step + 650}ms`
 const kevinAdders = [...new Set(s.tracks.filter((t) => t.artists.includes('Kevin (rapper)')).map((t) => t.addedBy))]
 </script>
 
@@ -14,15 +17,21 @@ const kevinAdders = [...new Set(s.tracks.filter((t) => t.artists.includes('Kevin
     <ol class="grid gap-1">
       <li
         v-for="([a, n], i) in top" :key="a"
-        class="flex items-baseline gap-4 text-[clamp(24px,4.6vw,44px)] leading-[1.15] font-extrabold tracking-[-0.02em]"
+        class="flex translate-y-3 items-baseline gap-4 text-[clamp(24px,4.6vw,44px)] leading-[1.15] font-extrabold tracking-[-0.02em] opacity-0 in-view:translate-y-0 in-view:opacity-100 in-view:transition-[opacity,translate,scale] in-view:delay-(--d)"
+        :class="i === 0 ? 'origin-left scale-90 in-view:scale-100 in-view:duration-600 in-view:ease-[cubic-bezier(0.34,1.7,0.64,1)]' : 'in-view:duration-400 in-view:ease-snappy'"
+        :style="{ '--d': delay(i) }"
       >
         <span class="w-[1.4em] text-[0.55em] opacity-60">{{ i + 1 }}</span>{{ a }}
         <small class="text-[15px] font-semibold tracking-normal opacity-80">{{ n }} nummers</small>
       </li>
     </ol>
-    <p v-if="!kevinAdders.includes('Kevin')" class="max-w-160 text-[clamp(17px,2.4vw,22px)]">
+    <p
+      v-if="!kevinAdders.includes('Kevin')"
+      class="max-w-160 text-[clamp(17px,2.4vw,22px)] opacity-0 in-view:opacity-100 in-view:transition-opacity in-view:delay-(--d) in-view:duration-500"
+      :style="{ '--d': twistDelay }"
+    >
       <b>Plot twist:</b> alle nummers van rapper Kevin zijn toegevoegd door
-      {{ kevinAdders.map((p) => p.split(' ')[0]).join(' en ') }}. Kevin zelf voegde er niet één toe.
+      super fan Rob en Stefan.
     </p>
   </Slide>
 </template>

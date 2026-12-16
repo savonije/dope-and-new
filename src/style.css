@@ -23,6 +23,8 @@
 
   --animate-drift: drift 17s ease-in-out infinite;
   --animate-peek: peek 1.6s cubic-bezier(0.3, 0, 0.2, 1);
+  --animate-turn: turn 4s linear infinite;
+  --animate-playhead: playhead 1.6s linear 0.15s both;
 
   @keyframes drift {
     0%, 100% { transform: none; }
@@ -33,6 +35,14 @@
     0%, 50%, 100% { transform: none; }
     25% { transform: translateX(-64px); }
     70% { transform: translateX(-24px); }
+  }
+  @keyframes turn {
+    to { transform: rotate(1turn); }
+  }
+  @keyframes playhead {
+    0% { left: 0; opacity: 1; }
+    90% { left: 100%; opacity: 1; }
+    100% { left: 100%; opacity: 0; }
   }
 }
 

@@ -11,8 +11,8 @@ const max = Math.max(...items.map(([, n]) => n))
     >
       <span>{{ label }}</span>
       <b
-        class="block h-3 origin-left scale-x-0 rounded bg-current xs:h-[26px] in-view:scale-x-100 in-view:transition-transform in-view:duration-900 in-view:ease-snappy"
-        :style="{ width: (n / max) * 100 + '%', transitionDelay: `${150 + i * 70}ms` }"
+        class="block h-3 origin-left scale-x-0 rounded bg-current xs:h-[26px] in-view:scale-x-100 in-view:transition-transform in-view:delay-(--d) in-view:duration-900 in-view:ease-snappy"
+        :style="{ width: (n / max) * 100 + '%', '--d': `${150 + i * 70}ms` }"
       />
       <span class="text-end font-extrabold">{{ n }}</span>
     </div>
