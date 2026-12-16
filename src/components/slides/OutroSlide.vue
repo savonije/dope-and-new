@@ -38,7 +38,7 @@ const pill = 'rounded-full px-5.5 py-3.5 font-extrabold whitespace-nowrap'
       <a
         :class="pill" class="inset-ring-2 inset-ring-current focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
         href="#nummers"
-      >Bekijk alle nummers ↓</a>
+      >Bekijk alle {{ s.playlist.year }} nummers ↓</a>
     </div>
   </Slide>
 </template>
