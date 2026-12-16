@@ -123,6 +123,7 @@ Als de data verandert, kloppen deze mogelijk niet meer:
 - `RecordSlide.vue`: "een blues-oudje van" bij het kortste nummer.
 - `OutroSlide.vue`: kop "Van gabber tot Gorillaz."
 - `ArtistSlide.vue`: de plot twist toont alleen als bijdrager "Kevin" geen nummer van "Kevin (rapper)" toevoegde.
+- `ArtistSlide.vue`: de albumhoes bij #1 komt uit de map `covers` (artiestnaam → afbeelding); een nieuwe #1 zonder entry toont geen hoes.
 - Persona's in `contributors.json` zijn handmatig gekozen.
 
 ## Data opnieuw ophalen
