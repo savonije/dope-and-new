@@ -42,7 +42,7 @@ src/
     Slide.vue          # wrapper per kaart (props bg, ink; slot #deco voor blobs, afgeknipt zodat de kaart niet horizontaal scrollt)
     Bars.vue           # geanimeerde horizontale balken ([label, n] of [label, n, parts] met parts = [{ label, color, n }] voor een opgedeelde balk), gebruikt door Genre- en PersonSlide
     TrackList.vue      # tabel met zoeken, filter op persoon/genre, sorteren
-    slides/            # Intro, Time, Genre, Artist, Share, Person (×7), Timeline, Record, Outro
+    slides/            # Intro, Time, Share, Genre, Artist, Person (×7), Timeline, Record, Outro
   style.css            # Tailwind: @theme (kleuren bg-green/pink/blue/lime/orange/yellow/ink/dark, font Bricolage Grotesque,
                        # breakpoint xs = 560px, keyframes drift/peek/turn/playhead), variant in-view:, utility blob, base-stijlen voor h1–h3
 ```

@@ -13,7 +13,7 @@ import RecordSlide from './components/slides/RecordSlide.vue'
 import OutroSlide from './components/slides/OutroSlide.vue'
 
 const stats = buildStats()
-const slides = [IntroSlide, TimeSlide, GenreSlide, ArtistSlide, ShareSlide, ...stats.profiles.map((p) => [PersonSlide, p]), TimelineSlide, RecordSlide, OutroSlide]
+const slides = [IntroSlide, TimeSlide, ShareSlide, GenreSlide, ArtistSlide, ...stats.profiles.map((p) => [PersonSlide, p]), TimelineSlide, RecordSlide, OutroSlide]
   .map((x) => [].concat(x))
 </script>
 
