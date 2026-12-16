@@ -4,7 +4,9 @@ import { ref, onMounted, onBeforeUnmount } from 'vue'
 const deck = ref(null)
 const current = ref(0)
 const count = ref(0)
+const nudge = ref(false)
 let observer
+let nudgeTimer
 
 const slides = () => [...deck.value.children]
 const go = (i) => {
@@ -22,18 +24,25 @@ onMounted(() => {
   const list = slides()
   count.value = list.length
   observer = new IntersectionObserver(
-    (entries) => entries.forEach((e) => { if (e.isIntersecting) current.value = list.indexOf(e.target) }),
+    (entries) => entries.forEach((e) => {
+      // isIntersecting is al true bij 1px zicht; de ratio zegt of de kaart echt in beeld is.
+      const on = e.intersectionRatio >= 0.6
+      e.target.classList.toggle('in', on)
+      if (on) current.value = list.indexOf(e.target)
+    }),
     { root: deck.value, threshold: 0.6 },
   )
   list.forEach((s) => observer.observe(s))
   addEventListener('keydown', onKey)
+  // Nog steeds op de eerste kaart na 5 s: laat de volgende kaart even piepen als hint om te sliden.
+  nudgeTimer = setTimeout(() => { nudge.value = current.value === 0 }, 5000)
 })
-onBeforeUnmount(() => { observer?.disconnect(); removeEventListener('keydown', onKey) })
+onBeforeUnmount(() => { observer?.disconnect(); clearTimeout(nudgeTimer); removeEventListener('keydown', onKey) })
 </script>
 
 <template>
   <div class="wrap">
-    <main ref="deck" class="deck"><slot /></main>
+    <main ref="deck" class="deck" :class="{ nudge }" @animationend="nudge = false"><slot /></main>
     <nav>
       <button aria-label="Vorige" :disabled="current === 0" @click="go(current - 1)">←</button>
       <div class="dots">
@@ -52,13 +61,19 @@ onBeforeUnmount(() => { observer?.disconnect(); removeEventListener('keydown', o
 }
 .deck::-webkit-scrollbar { display: none; }
 .deck > :deep(*) { flex: 0 0 100%; scroll-snap-align: start; }
+.nudge > :deep(*) { animation: peek 1.6s cubic-bezier(0.3, 0, 0.2, 1); }
+@keyframes peek {
+  0%, 50%, 100% { transform: none; }
+  25% { transform: translateX(-64px); }
+  70% { transform: translateX(-24px); }
+}
 nav {
   position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 10px;
   padding: 14px clamp(16px, 4vw, 40px); pointer-events: none;
 }
 nav > button {
   pointer-events: auto; width: 48px; height: 48px; border-radius: 50%; border: 0;
-  background: #000c; color: #fff; font: 800 20px Archivo, sans-serif; cursor: pointer;
+  background: #000c; color: #fff; font: 800 20px var(--font); cursor: pointer;
 }
 nav > button:disabled { opacity: 0.35; cursor: default; }
 nav button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }

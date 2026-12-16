@@ -20,7 +20,8 @@ const [first, second] = props.s.profiles
 </template>
 
 <style scoped>
-.share { display: flex; height: 64px; width: 100%; border-radius: 8px; overflow: hidden; }
+.share { display: flex; height: 64px; width: 100%; border-radius: 8px; overflow: hidden; clip-path: inset(0 100% 0 0); }
+.in .share { clip-path: inset(0); transition: clip-path 1.2s cubic-bezier(0.6, 0, 0.2, 1) 0.2s; }
 .share div { display: flex; align-items: flex-end; padding: 6px 8px; font-weight: 900; font-size: 14px; color: #0b0b0b; white-space: nowrap; overflow: hidden; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; font-weight: 600; font-size: 17px; }
 .legend span::before { content: ''; display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--c); margin-inline-end: 7px; }

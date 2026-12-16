@@ -30,16 +30,17 @@ Vue 3 + Vite, statische site, bedoeld voor GitHub Pages. Taal van de site: Neder
 src/
   data/
     tracks.json        # 161 nummers, de bron van alle statistieken
-    contributors.json  # per bijdrager: label, persona, kleur
-    playlist.json      # naam, url, saves, snapshotdatum, jaar
+    contributors.json  # per bijdrager: label, persona, kleur, foto (bestandsnaam in public/img/; zonder foto toont de kaart de eerste letter)
+    playlist.json      # naam, url, nextUrl + nextCover (playlist van volgend jaar en hoes in public/img/, op de laatste kaart), saves, snapshotdatum, jaar
   stats.js             # buildStats(): rekent alles uit tracks.json; fmtDuration, fmtDate
-  App.vue              # SlideDeck met 9 slides + TrackList + footer
+  App.vue              # SlideDeck: 8 vaste slides + per bijdrager een PersonSlide, dan TrackList + footer
   components/
-    SlideDeck.vue      # horizontale scroll-snap deck, pijltoetsen, voortgangsbolletjes
-    Slide.vue          # wrapper per kaart (props bg, ink; slot #deco voor blobs)
+    SlideDeck.vue      # horizontale scroll-snap deck, pijltoetsen, voortgangsbolletjes; zet class `in` op de kaart in beeld (start animaties); na 5 s op kaart 1 een "peek"-nudge
+    Slide.vue          # wrapper per kaart (props bg, ink; slot #deco voor blobs, afgeknipt zodat de kaart niet horizontaal scrollt)
+    Bars.vue           # geanimeerde horizontale balken ([label, n]), gebruikt door Genre- en PersonSlide
     TrackList.vue      # tabel met zoeken, filter op persoon/genre, sorteren
-    slides/            # Intro, Time, Genre, Artist, Share, Profile, Timeline, Record, Outro
-  style.css            # globale tokens (--green, --pink, --blue, --lime, --orange, --yellow), font Archivo
+    slides/            # Intro, Time, Genre, Artist, Share, Person (×7), Timeline, Record, Outro
+  style.css            # globale tokens (--green, --pink, --blue, --lime, --orange, --yellow), font Bricolage Grotesque via `--font` (400–800)
 ```
 
 ## Dataschema `tracks.json`
@@ -91,8 +92,11 @@ Genre wijzigen = alleen het veld `genre` in `tracks.json` aanpassen.
 
 ## Kernstatistieken (snapshot)
 
-161 nummers · 8 u 29 min · gem. 3:10 · 251 unieke artiesten (221 één keer) · 100 samenwerkingen ·
-35 explicit. Bijdragers: Kevin 64, Stefan 49, wilnoordhof 34, Rob 7, Lorenz 5, Bart 1, Andy 1.
+`stats.js` telt alleen nummers die in `playlist.year` zijn toegevoegd. Het ene nummer uit december 2025
+("solo", Fred again.., door Kevin) staat wel in `tracks.json` maar telt nergens mee, ook niet in de nummerlijst.
+
+160 nummers · 8 u 24 min · gem. 3:09 · 249 unieke artiesten (219 één keer) · 99 samenwerkingen ·
+34 explicit. Bijdragers: Kevin 63, Stefan 49, wilnoordhof 34, Rob 7, Lorenz 5, Bart 1, Andy 1.
 Top-artiesten: Kevin (rapper) 8, Tame Impala 4, Kybba 4, Coone/Gorillaz/Skrillex 3.
 Piekmaand november (32). Drukste exacte dag: 4 jan 2026 (9).
 

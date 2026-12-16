@@ -89,7 +89,7 @@ const sortBy = (k) => {
 .list { padding: 64px clamp(20px, 6vw, 72px) 24px; max-width: 1240px; margin: 0 auto; display: grid; gap: 16px; }
 .filters { display: flex; flex-wrap: wrap; gap: 10px; }
 input, select {
-  font: 16px Archivo, sans-serif; color: #fff; background: #242424; border: 1px solid #3a3a3a;
+  font: 16px var(--font); color: #fff; background: #242424; border: 1px solid #3a3a3a;
   border-radius: 99px; padding: 11px 16px; min-height: 44px;
 }
 input { flex: 1 1 240px; }
@@ -97,7 +97,7 @@ input:focus-visible, select:focus-visible, th button:focus-visible { outline: 3p
 .scroll { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 15px; }
 th { text-align: start; border-bottom: 1px solid #3a3a3a; }
-th button { background: none; border: 0; color: #b3b3b3; font: 600 13px Archivo, sans-serif; padding: 10px 8px; cursor: pointer; min-height: 44px; }
+th button { background: none; border: 0; color: #b3b3b3; font: 600 13px var(--font); padding: 10px 8px; cursor: pointer; min-height: 44px; }
 td { padding: 9px 8px; border-bottom: 1px solid #242424; vertical-align: top; }
 tbody tr:hover { background: #1c1c1c; }
 td small { display: block; color: #b3b3b3; font-size: 13px; }

@@ -7,18 +7,20 @@ import TimeSlide from './components/slides/TimeSlide.vue'
 import GenreSlide from './components/slides/GenreSlide.vue'
 import ArtistSlide from './components/slides/ArtistSlide.vue'
 import ShareSlide from './components/slides/ShareSlide.vue'
-import ProfileSlide from './components/slides/ProfileSlide.vue'
+import PersonSlide from './components/slides/PersonSlide.vue'
 import TimelineSlide from './components/slides/TimelineSlide.vue'
 import RecordSlide from './components/slides/RecordSlide.vue'
 import OutroSlide from './components/slides/OutroSlide.vue'
 
 const stats = buildStats()
-const slides = [IntroSlide, TimeSlide, GenreSlide, ArtistSlide, ShareSlide, ProfileSlide, TimelineSlide, RecordSlide, OutroSlide]
+// Na "wie deelde het meest" krijgt elke bijdrager een eigen kaart.
+const slides = [IntroSlide, TimeSlide, GenreSlide, ArtistSlide, ShareSlide, ...stats.profiles.map((p) => [PersonSlide, p]), TimelineSlide, RecordSlide, OutroSlide]
+  .map((x) => [].concat(x))
 </script>
 
 <template>
   <SlideDeck>
-    <component :is="slide" v-for="(slide, i) in slides" :key="i" :s="stats" />
+    <component :is="slide" v-for="([slide, p], i) in slides" :key="i" :s="stats" :p="p" />
   </SlideDeck>
   <TrackList :s="stats" />
   <footer class="foot">

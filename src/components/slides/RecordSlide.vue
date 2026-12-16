@@ -29,4 +29,9 @@ const records = [
 .rec div { border-top: 3px solid currentColor; padding-top: 10px; }
 .rec b { display: block; font-size: clamp(34px, 6vw, 56px); font-weight: 900; line-height: 1; letter-spacing: -0.03em; }
 .rec p { font-size: 15px; margin-top: 6px; }
+@media (max-width: 560px) {
+  .rec { grid-template-columns: 1fr 1fr; gap: 14px 16px; }
+  .rec div { border-top-width: 2px; padding-top: 6px; }
+  .rec p { font-size: 13px; line-height: 1.3; margin-top: 4px; }
+}
 </style>

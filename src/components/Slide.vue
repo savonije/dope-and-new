@@ -4,17 +4,18 @@ defineProps({ bg: String, ink: { type: String, default: '#fff' } })
 
 <template>
   <section class="s" :style="{ background: bg, color: ink }">
-    <slot name="deco" />
+    <div class="deco" aria-hidden="true"><slot name="deco" /></div>
     <div class="body"><slot /></div>
   </section>
 </template>
 
 <style scoped>
 .s {
-  position: relative; overflow-x: hidden; overflow-y: auto; height: 100%;
-  padding: 56px clamp(20px, 6vw, 72px) 96px;
+  position: relative; overflow: hidden auto; height: 100%;
+  padding: clamp(24px, 5svh, 56px) clamp(20px, 6vw, 72px) 88px;
   display: flex; flex-direction: column; justify-content: safe center;
 }
-.s :deep(.blob) { position: absolute; }
-.body { position: relative; z-index: 1; max-width: 1000px; display: flex; flex-direction: column; gap: 22px; }
+/* Blobs steken bewust buiten de kaart; deze laag knipt ze af zodat de kaart zelf niet horizontaal scrollt. */
+.deco { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.body { position: relative; z-index: 1; max-width: 1000px; display: flex; flex-direction: column; gap: clamp(12px, 2.4svh, 22px); }
 </style>

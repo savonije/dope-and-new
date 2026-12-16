@@ -8,6 +8,7 @@
   --lime: #cdf564;
   --orange: #ff6437;
   --yellow: #ffd23f;
+  --font: "Bricolage Grotesque", system-ui, sans-serif;
 }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; }
@@ -15,16 +16,28 @@ body {
   margin: 0;
   background: var(--dark);
   color: var(--ink);
-  font: 16px/1.45 Archivo, system-ui, sans-serif;
+  font: 16px/1.45 var(--font);
   overflow-x: clip;
 }
-h1, h2, h3 { font-weight: 900; line-height: 1.02; letter-spacing: -0.02em; margin: 0; }
-h2 { font-size: clamp(30px, 6vw, 52px); }
+h1, h2, h3 { font-weight: 900; line-height: 1.02; letter-spacing: -0.03em; margin: 0; }
+h2 { font-size: clamp(28px, 5vw, 44px); }
 p { margin: 0; }
 .k { font-size: 15px; font-weight: 600; opacity: 0.85; }
 .big { font-size: clamp(64px, 16vw, 170px); font-weight: 900; line-height: 0.9; letter-spacing: -0.04em; }
 .lead { font-size: clamp(17px, 2.4vw, 22px); max-width: 640px; }
-.blob { position: absolute; border-radius: 50%; z-index: 0; pointer-events: none; }
+.blob {
+  position: absolute; border-radius: 50%; z-index: 0; pointer-events: none;
+  animation: drift 17s ease-in-out infinite; will-change: transform;
+}
+/* Tweede bol op een kaart: ander tempo en startpunt, zodat ze niet synchroon bewegen. */
+.blob + .blob { animation-duration: 23s; animation-delay: -9s; animation-direction: reverse; }
+/* Alleen de kaart in beeld (class .in via SlideDeck) beweegt. */
+section:not(.in) .blob { animation-play-state: paused; }
+@keyframes drift {
+  0%, 100% { transform: none; }
+  33% { transform: translate(2.5vmin, -3vmin) scale(1.04); }
+  66% { transform: translate(-3vmin, 2vmin) scale(0.97); }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
