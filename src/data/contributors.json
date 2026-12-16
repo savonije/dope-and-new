@@ -1,0 +1,9 @@
+{
+  "Kevin": { "label": "Kevin", "persona": "De hardstyle-hipster", "color": "#1ed760" },
+  "Stefan van Veelen": { "label": "Stefan", "persona": "De clubganger", "color": "#f573a0" },
+  "wilnoordhof": { "label": "wilnoordhof", "persona": "De chill-curator", "color": "#cdf564" },
+  "Rob Westera": { "label": "Rob", "persona": "De Kevin-fan", "color": "#ff6437" },
+  "Lorenz": { "label": "Lorenz", "persona": "NL-rap puur", "color": "#4fc1ff" },
+  "bartwestera86": { "label": "Bart", "persona": "One-hit-wonder", "color": "#ffd23f" },
+  "Andy Tazelaar": { "label": "Andy", "persona": "One-hit-wonder", "color": "#b49bff" }
+}

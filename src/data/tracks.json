@@ -1,0 +1,2228 @@
+[
+ {
+  "pos": 1,
+  "title": "solo",
+  "artists": [
+   "Fred again..",
+   "Blanco"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2025-12-23",
+  "approxDate": false,
+  "duration": 292,
+  "explicit": true,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 2,
+  "title": "Keep Running",
+  "artists": [
+   "Wasted Penguinz",
+   "Demi Kanon"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-01",
+  "approxDate": false,
+  "duration": 170,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 3,
+  "title": "4 BY 4 BEATS (I Don't Care)",
+  "artists": [
+   "Coone"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-01",
+  "approxDate": false,
+  "duration": 126,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 4,
+  "title": "The Happy Dictator",
+  "artists": [
+   "Gorillaz",
+   "Sparks"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 284,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 5,
+  "title": "Do You Do This Often",
+  "artists": [
+   "Le P"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 170,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 6,
+  "title": "Euphorians",
+  "artists": [
+   "LNY TNZ",
+   "Dark-E"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 166,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 7,
+  "title": "Refuge",
+  "artists": [
+   "ILLENIUM",
+   "Norma Jean Martine"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 201,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 8,
+  "title": "Cold 2 The Touch",
+  "artists": [
+   "Angel Du$t"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 114,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 9,
+  "title": "Rocket",
+  "artists": [
+   "Robbie Williams",
+   "Tony Iommi"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 166,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 10,
+  "title": "Rumors",
+  "artists": [
+   "Tomas Grey"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 162,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 11,
+  "title": "Dracula",
+  "artists": [
+   "Tame Impala"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 205,
+  "explicit": true,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 12,
+  "title": "Te Laat",
+  "artists": [
+   "Josylvio",
+   "Zefanio"
+  ],
+  "addedBy": "Lorenz",
+  "addedAt": "2026-01-04",
+  "approxDate": false,
+  "duration": 219,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 13,
+  "title": "Midnight Cruiser",
+  "artists": [
+   "De Nachtwacht"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-01-05",
+  "approxDate": false,
+  "duration": 171,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 14,
+  "title": "High Like The Sky",
+  "artists": [
+   "Killen."
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-01-05",
+  "approxDate": false,
+  "duration": 182,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 15,
+  "title": "We Don't Care",
+  "artists": [
+   "NM"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-01-06",
+  "approxDate": false,
+  "duration": 137,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 16,
+  "title": "Miles Away",
+  "artists": [
+   "Ofenbach"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-01-24",
+  "approxDate": false,
+  "duration": 147,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 17,
+  "title": "FRESH",
+  "artists": [
+   "BACKWHEN",
+   "Skeler"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-02-01",
+  "approxDate": false,
+  "duration": 153,
+  "explicit": true,
+  "genre": "Bass & Dubstep"
+ },
+ {
+  "pos": 18,
+  "title": "Better Off",
+  "artists": [
+   "Gelida",
+   "Otto Palmborg"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-02-03",
+  "approxDate": false,
+  "duration": 174,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 19,
+  "title": "Nothing Ever Feels The Same",
+  "artists": [
+   "B-Front",
+   "Atmozfears"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-02-04",
+  "approxDate": false,
+  "duration": 170,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 20,
+  "title": "Teardrop (Friction & Subsonic Remix)",
+  "artists": [
+   "Hannah Boleyn",
+   "Friction",
+   "Subsonic"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-02-04",
+  "approxDate": false,
+  "duration": 193,
+  "explicit": false,
+  "genre": "Drum & Bass"
+ },
+ {
+  "pos": 21,
+  "title": "Rain",
+  "artists": [
+   "FISHER"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-02-09",
+  "approxDate": false,
+  "duration": 208,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 22,
+  "title": "PREACHER MAN",
+  "artists": [
+   "Ye"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-02-10",
+  "approxDate": false,
+  "duration": 181,
+  "explicit": true,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 23,
+  "title": "Vervreemd",
+  "artists": [
+   "Kevin (rapper)",
+   "Bente"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-02-11",
+  "approxDate": false,
+  "duration": 208,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 24,
+  "title": "NO DAYS OFF",
+  "artists": [
+   "KM",
+   "Kevin (rapper)"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-02-11",
+  "approxDate": false,
+  "duration": 186,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 25,
+  "title": "Loco Loco",
+  "artists": [
+   "Gordo",
+   "Reinier Zonneveld"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-02-13",
+  "approxDate": false,
+  "duration": 136,
+  "explicit": true,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 26,
+  "title": "FADE",
+  "artists": [
+   "Alesso",
+   "Pendulum"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-02-16",
+  "approxDate": false,
+  "duration": 178,
+  "explicit": false,
+  "genre": "Drum & Bass"
+ },
+ {
+  "pos": 27,
+  "title": "Vierentwintigdelig Noodpakket",
+  "artists": [
+   "Lamme Frans"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-02-16",
+  "approxDate": false,
+  "duration": 189,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 28,
+  "title": "To Love Somebody",
+  "artists": [
+   "Al Green"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-02-16",
+  "approxDate": false,
+  "duration": 225,
+  "explicit": false,
+  "genre": "Soul, Funk & R&B"
+ },
+ {
+  "pos": 29,
+  "title": "TECHNO ACID",
+  "artists": [
+   "LNY TNZ",
+   "ALYSSA JOLEE"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-02-20",
+  "approxDate": false,
+  "duration": 147,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 30,
+  "title": "Hou Me Vast",
+  "artists": [
+   "Bokoesam",
+   "Bryan Mg"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-02-25",
+  "approxDate": false,
+  "duration": 188,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 31,
+  "title": "Ворона (Dan Korshunov remix)",
+  "artists": [
+   "Кэнни",
+   "МС Дымка",
+   "Dan Korshunov"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-02-25",
+  "approxDate": false,
+  "duration": 162,
+  "explicit": true,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 32,
+  "title": "I Love It",
+  "artists": [
+   "Kybba",
+   "J Balvin",
+   "Rytikal"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-03-02",
+  "approxDate": false,
+  "duration": 178,
+  "explicit": false,
+  "genre": "Latin & Dancehall"
+ },
+ {
+  "pos": 33,
+  "title": "Damascus",
+  "artists": [
+   "Gorillaz",
+   "Omar Souleyman",
+   "Yasiin Bey"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-03-02",
+  "approxDate": false,
+  "duration": 244,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 34,
+  "title": "A Perfect Dive",
+  "artists": [
+   "Ken Yates"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-02-28",
+  "approxDate": false,
+  "duration": 206,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 35,
+  "title": "CLOVER",
+  "artists": [
+   "IDK",
+   "Joey Valence & Brae"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-03-03",
+  "approxDate": false,
+  "duration": 189,
+  "explicit": true,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 36,
+  "title": "DAYS GO",
+  "artists": [
+   "Jack Shore",
+   "Dodo Nyoka"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-03-04",
+  "approxDate": false,
+  "duration": 237,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 37,
+  "title": "Magnetic",
+  "artists": [
+   "The Bausa"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-03-06",
+  "approxDate": false,
+  "duration": 181,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 38,
+  "title": "Shinjuku",
+  "artists": [
+   "Franky Rizardo"
+  ],
+  "addedBy": "Lorenz",
+  "addedAt": "2026-03-20",
+  "approxDate": false,
+  "duration": 167,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 39,
+  "title": "Dreamin' About You",
+  "artists": [
+   "Josh Hunter",
+   "Lily Denning"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-03-08",
+  "approxDate": false,
+  "duration": 147,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 40,
+  "title": "Orange County",
+  "artists": [
+   "Gorillaz",
+   "Bizarrap",
+   "Kara Jackson",
+   "Anoushka Shankar"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-03-09",
+  "approxDate": false,
+  "duration": 208,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 41,
+  "title": "No More Lies",
+  "artists": [
+   "Thundercat",
+   "Tame Impala"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-03-10",
+  "approxDate": false,
+  "duration": 327,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 42,
+  "title": "Talk To You",
+  "artists": [
+   "ANOTR",
+   "54 Ultra"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-03-12",
+  "approxDate": false,
+  "duration": 191,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 43,
+  "title": "Ik Ken Die Girls",
+  "artists": [
+   "Yung Felix",
+   "Bartofso",
+   "Rijck"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-03-12",
+  "approxDate": false,
+  "duration": 136,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 44,
+  "title": "Lekker voor je",
+  "artists": [
+   "Lil Kleine"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-03-12",
+  "approxDate": false,
+  "duration": 91,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 45,
+  "title": "Take It Back",
+  "artists": [
+   "Dr Rude",
+   "The Darkraver"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-03-19",
+  "approxDate": false,
+  "duration": 172,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 46,
+  "title": "Giving Up Air",
+  "artists": [
+   "The Temper Trap"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-03-17",
+  "approxDate": false,
+  "duration": 287,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 47,
+  "title": "Niks Persoonlijks",
+  "artists": [
+   "Kevin (rapper)"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-03-20",
+  "approxDate": false,
+  "duration": 158,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 48,
+  "title": "murder me",
+  "artists": [
+   "The Haunted Youth"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-03-21",
+  "approxDate": false,
+  "duration": 155,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 49,
+  "title": "Let Yourself Go",
+  "artists": [
+   "DJ Isaac"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-03-21",
+  "approxDate": false,
+  "duration": 173,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 50,
+  "title": "ALL THE LOVE",
+  "artists": [
+   "Ye",
+   "Andre Troutman"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-03-31",
+  "approxDate": false,
+  "duration": 229,
+  "explicit": false,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 51,
+  "title": "Don't Worry About Tomorrow",
+  "artists": [
+   "DRAY"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-04-03",
+  "approxDate": false,
+  "duration": 194,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 52,
+  "title": "Flowers In The Water",
+  "artists": [
+   "The Boxer Rebellion"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-04-04",
+  "approxDate": false,
+  "duration": 239,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 53,
+  "title": "Beautiful",
+  "artists": [
+   "Anyma",
+   "Joji"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-04-08",
+  "approxDate": false,
+  "duration": 215,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 54,
+  "title": "Awake Tonight",
+  "artists": [
+   "AFROJACK",
+   "Sia",
+   "David Guetta"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-04-10",
+  "approxDate": false,
+  "duration": 190,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 55,
+  "title": "The Hate of Friends",
+  "artists": [
+   "Tory Lanez"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-04-10",
+  "approxDate": false,
+  "duration": 133,
+  "explicit": true,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 56,
+  "title": "What Would It Be",
+  "artists": [
+   "STRAENGE"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-04-20",
+  "approxDate": false,
+  "duration": 216,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 57,
+  "title": "Song Cry",
+  "artists": [
+   "JAŸ-Z"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-04-21",
+  "approxDate": false,
+  "duration": 302,
+  "explicit": true,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 58,
+  "title": "Weightless",
+  "artists": [
+   "Syn Cole"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-04-21",
+  "approxDate": false,
+  "duration": 175,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 59,
+  "title": "Obvious",
+  "artists": [
+   "Chris Brown"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-04-21",
+  "approxDate": false,
+  "duration": 186,
+  "explicit": true,
+  "genre": "Soul, Funk & R&B"
+ },
+ {
+  "pos": 60,
+  "title": "Where's Your Head At (Steve Angello Remix)",
+  "artists": [
+   "Basement Jaxx",
+   "Steve Angello"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-04-22",
+  "approxDate": false,
+  "duration": 180,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 61,
+  "title": "Infinite Heart",
+  "artists": [
+   "Lincoln Jesser"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-05-02",
+  "approxDate": false,
+  "duration": 141,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 62,
+  "title": "Sacred Oath (Defqon.1 2026 Anthem)",
+  "artists": [
+   "D-Sturb",
+   "E-Life"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-04-29",
+  "approxDate": false,
+  "duration": 298,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 63,
+  "title": "We Own The Night",
+  "artists": [
+   "Rebelion",
+   "Micah Martin"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-04-30",
+  "approxDate": false,
+  "duration": 219,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 64,
+  "title": "Closure",
+  "artists": [
+   "D.O.D",
+   "Hayley May"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-05-01",
+  "approxDate": false,
+  "duration": 147,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 65,
+  "title": "Nala (Bring Me Home)",
+  "artists": [
+   "Civara"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-05-03",
+  "approxDate": false,
+  "duration": 144,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 66,
+  "title": "Satisfy",
+  "artists": [
+   "Calvin Harris",
+   "Jazzy"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-05-08",
+  "approxDate": false,
+  "duration": 186,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 67,
+  "title": "Smoke",
+  "artists": [
+   "Skrillex",
+   "ISOxo",
+   "Cristale",
+   "TeeZandos"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-05-08",
+  "approxDate": false,
+  "duration": 150,
+  "explicit": false,
+  "genre": "Bass & Dubstep"
+ },
+ {
+  "pos": 68,
+  "title": "Return Of The Return",
+  "artists": [
+   "Coone",
+   "Rooler"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-05-11",
+  "approxDate": false,
+  "duration": 175,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 69,
+  "title": "Ewa Safi",
+  "artists": [
+   "Noano",
+   "Lil Kleine"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-05-15",
+  "approxDate": false,
+  "duration": 143,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 70,
+  "title": "Repeat It",
+  "artists": [
+   "Martin Garrix",
+   "Ed Sheeran"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-05-15",
+  "approxDate": false,
+  "duration": 191,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 71,
+  "title": "Nothing Left",
+  "artists": [
+   "Rules",
+   "Coldabank",
+   "SHYA"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-05-21",
+  "approxDate": false,
+  "duration": 180,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 72,
+  "title": "Evolution",
+  "artists": [
+   "Nothing But Thieves"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-05-26",
+  "approxDate": false,
+  "duration": 225,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 73,
+  "title": "Gabber Baller Man",
+  "artists": [
+   "Paul Elstak",
+   "Steve Modana"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-05-29",
+  "approxDate": false,
+  "duration": 192,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 74,
+  "title": "Just The Way You Are (David Guetta Remix)",
+  "artists": [
+   "Milky",
+   "David Guetta"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-06-02",
+  "approxDate": false,
+  "duration": 181,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 75,
+  "title": "Free Your Mind",
+  "artists": [
+   "Brennan Heart"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-04",
+  "approxDate": false,
+  "duration": 207,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 76,
+  "title": "circles",
+  "artists": [
+   "Atmozfears",
+   "Demi Kanon"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-05",
+  "approxDate": false,
+  "duration": 202,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 77,
+  "title": "UNBROKEN WRATH",
+  "artists": [
+   "山口 直子"
+  ],
+  "addedBy": "bartwestera86",
+  "addedAt": "2026-06-13",
+  "approxDate": false,
+  "duration": 214,
+  "explicit": false,
+  "genre": "Overig"
+ },
+ {
+  "pos": 78,
+  "title": "Be Gentle With My Pussy",
+  "artists": [
+   "Banned Vinyl",
+   "Closetta Barton"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-06-14",
+  "approxDate": false,
+  "duration": 88,
+  "explicit": true,
+  "genre": "Soul, Funk & R&B"
+ },
+ {
+  "pos": 79,
+  "title": "Noche Without You",
+  "artists": [
+   "Skrillex",
+   "Feid"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-06-17",
+  "approxDate": false,
+  "duration": 203,
+  "explicit": false,
+  "genre": "Bass & Dubstep"
+ },
+ {
+  "pos": 80,
+  "title": "Guitar Man",
+  "artists": [
+   "Keith Urban",
+   "John Mayer"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-17",
+  "approxDate": false,
+  "duration": 309,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 81,
+  "title": "VOETBAL",
+  "artists": [
+   "De Jeugd Van Tegenwoordig"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-17",
+  "approxDate": false,
+  "duration": 186,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 82,
+  "title": "Guardian Angel (Ben Nicky Remix)",
+  "artists": [
+   "Dimension",
+   "Karen Harding",
+   "Ben Nicky"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-17",
+  "approxDate": false,
+  "duration": 255,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 83,
+  "title": "Lose Myself",
+  "artists": [
+   "The Bausa"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-06-19",
+  "approxDate": false,
+  "duration": 166,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 84,
+  "title": "Whatever Turns You On",
+  "artists": [
+   "Axwell",
+   "Bonn"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-06-26",
+  "approxDate": false,
+  "duration": 195,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 85,
+  "title": "Tomorrow Can Wait",
+  "artists": [
+   "D-Block & S-te-Fan",
+   "Dual Damage"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-06-26",
+  "approxDate": false,
+  "duration": 192,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 86,
+  "title": "i don't want to fall in love",
+  "artists": [
+   "civilian"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-06-28",
+  "approxDate": false,
+  "duration": 128,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 87,
+  "title": "pAPi wiTH tOKisCha",
+  "artists": [
+   "Diplo",
+   "Major Lazer",
+   "Tokischa"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-29",
+  "approxDate": false,
+  "duration": 162,
+  "explicit": false,
+  "genre": "Latin & Dancehall"
+ },
+ {
+  "pos": 88,
+  "title": "Hummer",
+  "artists": [
+   "Tame Impala"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-29",
+  "approxDate": false,
+  "duration": 361,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 89,
+  "title": "I Don't Wanna Hurt You",
+  "artists": [
+   "Clean Bandit",
+   "Biig Piig"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-06-29",
+  "approxDate": false,
+  "duration": 185,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 90,
+  "title": "Jiiieehaaaa (Warrior Workout 2026 OST)",
+  "artists": [
+   "Coone",
+   "Diss Reaction"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-07-02",
+  "approxDate": false,
+  "duration": 159,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 91,
+  "title": "Andersom",
+  "artists": [
+   "D-Double",
+   "Boef"
+  ],
+  "addedBy": "Lorenz",
+  "addedAt": "2026-07-01",
+  "approxDate": false,
+  "duration": 230,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 92,
+  "title": "Pijn",
+  "artists": [
+   "D-Double"
+  ],
+  "addedBy": "Lorenz",
+  "addedAt": "2026-07-01",
+  "approxDate": false,
+  "duration": 241,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 93,
+  "title": "To The Stars",
+  "artists": [
+   "Paul Elstak",
+   "Warface"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-07-02",
+  "approxDate": false,
+  "duration": 226,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 94,
+  "title": "Slow Down (Can't Stop Thinking)",
+  "artists": [
+   "DÏVÄG"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-07-04",
+  "approxDate": false,
+  "duration": 149,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 95,
+  "title": "Ella Elle L'a",
+  "artists": [
+   "Showtek",
+   "Kate Ryan"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-07-06",
+  "approxDate": false,
+  "duration": 155,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 96,
+  "title": "Bass In Mein Kopf",
+  "artists": [
+   "Outsiders",
+   "Zany"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-07-27",
+  "approxDate": false,
+  "duration": 165,
+  "explicit": true,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 97,
+  "title": "One and the Same",
+  "artists": [
+   "Thee Sacred Souls",
+   "Victor Axelrod"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-08-04",
+  "approxDate": false,
+  "duration": 223,
+  "explicit": false,
+  "genre": "Soul, Funk & R&B"
+ },
+ {
+  "pos": 98,
+  "title": "WannaCry",
+  "artists": [
+   "Ninajirachi",
+   "Porter Robinson"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-08-04",
+  "approxDate": false,
+  "duration": 219,
+  "explicit": false,
+  "genre": "Bass & Dubstep"
+ },
+ {
+  "pos": 99,
+  "title": "MACDONALDS",
+  "artists": [
+   "Blessd",
+   "Kybba"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-08-06",
+  "approxDate": false,
+  "duration": 126,
+  "explicit": true,
+  "genre": "Latin & Dancehall"
+ },
+ {
+  "pos": 100,
+  "title": "Happiness Is So Sad",
+  "artists": [
+   "Swedish House Mafia",
+   "Lykke Li"
+  ],
+  "addedBy": "Lorenz",
+  "addedAt": "2026-08-06",
+  "approxDate": false,
+  "duration": 232,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 101,
+  "title": "Love Me",
+  "artists": [
+   "MOTU",
+   "BLEND"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-08-06",
+  "approxDate": false,
+  "duration": 191,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 102,
+  "title": "TALKING IN OUR SLEEP",
+  "artists": [
+   "COSMOS JONES"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-08-08",
+  "approxDate": false,
+  "duration": 128,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 103,
+  "title": "wHERE the rhythm goes",
+  "artists": [
+   "Koven"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-08-10",
+  "approxDate": false,
+  "duration": 195,
+  "explicit": false,
+  "genre": "Drum & Bass"
+ },
+ {
+  "pos": 104,
+  "title": "Moët Dat Nou",
+  "artists": [
+   "Robert van Hemert",
+   "Donnie"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-08-13",
+  "approxDate": false,
+  "duration": 154,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 105,
+  "title": "ZOLA",
+  "artists": [
+   "JOHN MERXIA"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-08-16",
+  "approxDate": false,
+  "duration": 138,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 106,
+  "title": "Let Me Forget You",
+  "artists": [
+   "Warriner",
+   "LORYN"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-08-21",
+  "approxDate": false,
+  "duration": 167,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 107,
+  "title": "Insignificant Other",
+  "artists": [
+   "Queens of the Stone Age"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-08-31",
+  "approxDate": false,
+  "duration": 353,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 108,
+  "title": "FADE AWAY",
+  "artists": [
+   "San Holo",
+   "Tisoki"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-08-31",
+  "approxDate": false,
+  "duration": 153,
+  "explicit": false,
+  "genre": "Bass & Dubstep"
+ },
+ {
+  "pos": 109,
+  "title": "Garden Of Bass",
+  "artists": [
+   "Ricardo Moreno",
+   "Korsakoff"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-09-08",
+  "approxDate": false,
+  "duration": 208,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 110,
+  "title": "Mad Technology",
+  "artists": [
+   "CZARFACE",
+   "Frankie Pulitzer",
+   "Method Man"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-09-10",
+  "approxDate": false,
+  "duration": 223,
+  "explicit": true,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 111,
+  "title": "Domino",
+  "artists": [
+   "DaLu JaVa"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-09-18",
+  "approxDate": false,
+  "duration": 149,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 112,
+  "title": "You Got Me Singin' Like (Ayoo)",
+  "artists": [
+   "Subsurface"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-09-21",
+  "approxDate": false,
+  "duration": 131,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 113,
+  "title": "So Good",
+  "artists": [
+   "Jhené Aiko",
+   "Kendrick Lamar"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-09-23",
+  "approxDate": false,
+  "duration": 237,
+  "explicit": true,
+  "genre": "Soul, Funk & R&B"
+ },
+ {
+  "pos": 114,
+  "title": "Company",
+  "artists": [
+   "Clean Bandit",
+   "Chlöe",
+   "OMAH LAY"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-09-28",
+  "approxDate": false,
+  "duration": 172,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 115,
+  "title": "MINDCONTROLLER 2K26",
+  "artists": [
+   "TNT",
+   "Ruffneck",
+   "Technoboy",
+   "Tuneboy"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-10-05",
+  "approxDate": false,
+  "duration": 167,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 116,
+  "title": "My Lover",
+  "artists": [
+   "Otto Knows"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-10-12",
+  "approxDate": false,
+  "duration": 182,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 117,
+  "title": "My House",
+  "artists": [
+   "DJ Isaac"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-10-14",
+  "approxDate": false,
+  "duration": 210,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 118,
+  "title": "Essa Ta Quente",
+  "artists": [
+   "Chase & Status",
+   "Skrillex"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-10-15",
+  "approxDate": false,
+  "duration": 166,
+  "explicit": true,
+  "genre": "Drum & Bass"
+ },
+ {
+  "pos": 119,
+  "title": "Disgruntled",
+  "artists": [
+   "Chase & Status",
+   "J Hus",
+   "IRAH"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-10-15",
+  "approxDate": false,
+  "duration": 192,
+  "explicit": true,
+  "genre": "Drum & Bass"
+ },
+ {
+  "pos": 120,
+  "title": "Moon So High",
+  "artists": [
+   "Remi Wolf",
+   "John Mayer"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-10-19",
+  "approxDate": false,
+  "duration": 226,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 121,
+  "title": "Dicht Bij Het Vuur",
+  "artists": [
+   "Racoon"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-10-25",
+  "approxDate": false,
+  "duration": 224,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 122,
+  "title": "Ewa Lieffie",
+  "artists": [
+   "Freddy Moreira",
+   "Poke",
+   "Adje"
+  ],
+  "addedBy": "Andy Tazelaar",
+  "addedAt": "2026-11-04",
+  "approxDate": false,
+  "duration": 95,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 123,
+  "title": "Someday, Somewhere",
+  "artists": [
+   "Jungle"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-11-05",
+  "approxDate": false,
+  "duration": 151,
+  "explicit": false,
+  "genre": "Soul, Funk & R&B"
+ },
+ {
+  "pos": 124,
+  "title": "Kom Naar Huis",
+  "artists": [
+   "The Opposites"
+  ],
+  "addedBy": "Rob Westera",
+  "addedAt": "2026-11-15",
+  "approxDate": false,
+  "duration": 167,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 125,
+  "title": "Spijt Komt Later",
+  "artists": [
+   "Isabèl Usher",
+   "Kraantje Pappie"
+  ],
+  "addedBy": "Rob Westera",
+  "addedAt": "2026-11-15",
+  "approxDate": false,
+  "duration": 169,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 126,
+  "title": "SRRY",
+  "artists": [
+   "Kevin (rapper)",
+   "Idaly"
+  ],
+  "addedBy": "Rob Westera",
+  "addedAt": "2026-11-15",
+  "approxDate": false,
+  "duration": 194,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 127,
+  "title": "Infinite",
+  "artists": [
+   "Eminem"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-11-16",
+  "approxDate": false,
+  "duration": 251,
+  "explicit": false,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 128,
+  "title": "WELCOME",
+  "artists": [
+   "IDK",
+   "Eminem",
+   "J Dilla"
+  ],
+  "addedBy": "Rob Westera",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 162,
+  "explicit": true,
+  "genre": "Hiphop & Rap"
+ },
+ {
+  "pos": 129,
+  "title": "Dino",
+  "artists": [
+   "AFROJACK"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 207,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 130,
+  "title": "Feels Like Friday",
+  "artists": [
+   "Jengi",
+   "Tom Did It"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 189,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 131,
+  "title": "Ik Droom",
+  "artists": [
+   "Fresku",
+   "Metropole Orkest",
+   "Glennis Grace"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 178,
+  "explicit": false,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 132,
+  "title": "iPod Touch (Madeon Remix)",
+  "artists": [
+   "Ninajirachi",
+   "Madeon"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 214,
+  "explicit": false,
+  "genre": "Bass & Dubstep"
+ },
+ {
+  "pos": 133,
+  "title": "Stamina",
+  "artists": [
+   "Leyo",
+   "Thierry Ganz"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 165,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 134,
+  "title": "Frass Bad",
+  "artists": [
+   "Tribal Kush",
+   "Kybba",
+   "Kalibwoy"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 155,
+  "explicit": true,
+  "genre": "Latin & Dancehall"
+ },
+ {
+  "pos": 135,
+  "title": "ABC (Disco Dom Refunk)",
+  "artists": [
+   "The Jackson 5",
+   "Disco Dom",
+   "Dombresky"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 180,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 136,
+  "title": "Long Jacket",
+  "artists": [
+   "Chris Lake",
+   "Chris Lorenzo",
+   "Kenny Beats",
+   "CAKE"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 211,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 137,
+  "title": "Bruk Out",
+  "artists": [
+   "Kybba",
+   "Blaiz Fayah",
+   "Kalibwoy"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 140,
+  "explicit": false,
+  "genre": "Latin & Dancehall"
+ },
+ {
+  "pos": 138,
+  "title": "Wildeburg",
+  "artists": [
+   "Kevin (rapper)"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 141,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 139,
+  "title": "Dangerous",
+  "artists": [
+   "CHRIS STASSY",
+   "Interplanetary Criminal"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 286,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 140,
+  "title": "RE4SON",
+  "artists": [
+   "Hardwell",
+   "4444 OF A KIND",
+   "Sub Zero Project",
+   "D-Block & S-te-Fan"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 217,
+  "explicit": true,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 141,
+  "title": "Bass Got Me Up All Night",
+  "artists": [
+   "Yellow Claw",
+   "T A N E"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 145,
+  "explicit": false,
+  "genre": "Bass & Dubstep"
+ },
+ {
+  "pos": 142,
+  "title": "NRG",
+  "artists": [
+   "Johannes Schuster",
+   "Lil Rave Machine"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 175,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 143,
+  "title": "Amazonico",
+  "artists": [
+   "Kevin (rapper)"
+  ],
+  "addedBy": "Rob Westera",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 168,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 144,
+  "title": "Pistache",
+  "artists": [
+   "Kevin (rapper)",
+   "JoeyAK"
+  ],
+  "addedBy": "Rob Westera",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 142,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 145,
+  "title": "Nayé",
+  "artists": [
+   "Civara"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-11-18",
+  "approxDate": true,
+  "duration": 149,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 146,
+  "title": "Get It On",
+  "artists": [
+   "Ejeca"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 184,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 147,
+  "title": "Love Is Not Enough",
+  "artists": [
+   "Project One",
+   "Headhunterz",
+   "Wildstylez"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 185,
+  "explicit": false,
+  "genre": "Hardstyle & Hardcore"
+ },
+ {
+  "pos": 148,
+  "title": "Flower In A Hurricane",
+  "artists": [
+   "Justice",
+   "Tame Impala",
+   "SZA",
+   "King Gizzard & The Lizard Wizard"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 224,
+  "explicit": false,
+  "genre": "Indie, Rock & Alt"
+ },
+ {
+  "pos": 149,
+  "title": "Rook",
+  "artists": [
+   "Kevin (rapper)",
+   "Willem"
+  ],
+  "addedBy": "Rob Westera",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 210,
+  "explicit": true,
+  "genre": "Nederlandse hiphop & pop"
+ },
+ {
+  "pos": 150,
+  "title": "Paradise",
+  "artists": [
+   "Sam Divine"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 153,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 151,
+  "title": "WORLDWIDE",
+  "artists": [
+   "PAWSA"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 237,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 152,
+  "title": "Accelerate",
+  "artists": [
+   "Mr. Belt & Wezol",
+   "HARLEE"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 152,
+  "explicit": true,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 153,
+  "title": "Air",
+  "artists": [
+   "Surf Mesa",
+   "The Temper Trap"
+  ],
+  "addedBy": "Stefan van Veelen",
+  "addedAt": "2026-11-25",
+  "approxDate": true,
+  "duration": 244,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ },
+ {
+  "pos": 154,
+  "title": "I Could Be Madonna",
+  "artists": [
+   "Barry Can't Swim",
+   "Sammy Virji"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-12-02",
+  "approxDate": true,
+  "duration": 195,
+  "explicit": false,
+  "genre": "House & Techno"
+ },
+ {
+  "pos": 155,
+  "title": "We Shouldn't Party",
+  "artists": [
+   "oskar med k",
+   "Killen.",
+   "KURT."
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-12-02",
+  "approxDate": true,
+  "duration": 266,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 156,
+  "title": "For Your Eyes Only",
+  "artists": [
+   "Astral Weeks"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-12-02",
+  "approxDate": true,
+  "duration": 177,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 157,
+  "title": "Exhale",
+  "artists": [
+   "Lyrah"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-12-02",
+  "approxDate": true,
+  "duration": 207,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 158,
+  "title": "Luvstruck",
+  "artists": [
+   "Tantrum Desire",
+   "Southside Spinners"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-12-10",
+  "approxDate": true,
+  "duration": 191,
+  "explicit": false,
+  "genre": "Drum & Bass"
+ },
+ {
+  "pos": 159,
+  "title": "starlight",
+  "artists": [
+   "Conrad.",
+   "Jai Wolf",
+   "Lyrah"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-12-11",
+  "approxDate": true,
+  "duration": 240,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 160,
+  "title": "Keep on Falling",
+  "artists": [
+   "OBS"
+  ],
+  "addedBy": "wilnoordhof",
+  "addedAt": "2026-12-12",
+  "approxDate": true,
+  "duration": 187,
+  "explicit": false,
+  "genre": "Melodic & Chill"
+ },
+ {
+  "pos": 161,
+  "title": "Not Giving Up On Us",
+  "artists": [
+   "Martin Garrix",
+   "Aitana"
+  ],
+  "addedBy": "Kevin",
+  "addedAt": "2026-12-16",
+  "approxDate": false,
+  "duration": 225,
+  "explicit": false,
+  "genre": "EDM & Dance"
+ }
+]
