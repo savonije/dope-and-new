@@ -23,6 +23,9 @@ Vue 3 + Vite, statische site, bedoeld voor GitHub Pages. Taal van de site: Neder
 - `npm run dev` — lokale devserver
 - `npm run build` — productiebuild naar `dist/`
 - `vite.config.js` gebruikt `base: './'`, zodat de build op elk subpad werkt (`<user>.github.io/<repo>/`).
+- GitHub Pages cachet `index.html` 10 minuten. Een inline script in `index.html` haalt de live HTML op zonder cache
+  en herlaadt één keer als die naar een nieuwere bundel wijst. Afbeeldingen staan in `src/assets/img/` en krijgen
+  via `imgUrl()` (stats.js) een hash in hun naam, dus ook een vervangen foto is na een deploy direct zichtbaar.
 
 ## Structuur
 
@@ -30,12 +33,12 @@ Vue 3 + Vite, statische site, bedoeld voor GitHub Pages. Taal van de site: Neder
 src/
   data/
     tracks.json        # 161 nummers, de bron van alle statistieken
-    contributors.json  # per bijdrager: label, persona, kleur, foto (bestandsnaam in public/img/; zonder foto toont de kaart de eerste letter)
-    playlist.json      # naam, url, nextUrl + nextCover (playlist van volgend jaar en hoes in public/img/, op de laatste kaart), saves, snapshotdatum, jaar
+    contributors.json  # per bijdrager: label, persona, kleur, foto (bestandsnaam in src/assets/img/; zonder foto toont de kaart de eerste letter)
+    playlist.json      # naam, url, nextUrl + nextCover (playlist van volgend jaar en hoes in src/assets/img/, op de laatste kaart), saves, snapshotdatum, jaar
   stats.js             # buildStats(): rekent alles uit tracks.json; fmtDuration, fmtDate
   App.vue              # SlideDeck: 8 vaste slides + per bijdrager een PersonSlide, dan TrackList + footer
   components/
-    SlideDeck.vue      # horizontale scroll-snap deck, pijltoetsen, voortgangsbolletjes; zet class `in` op de kaart in beeld (start animaties); na 5 s op kaart 1 een "peek"-nudge
+    SlideDeck.vue      # horizontale scroll-snap deck, pijltoetsen, voortgangsbolletjes; zet class `in` op de kaart in beeld (start animaties); na 5 s op kaart 1 een "peek"-nudge; slepen met de muis op desktop
     Slide.vue          # wrapper per kaart (props bg, ink; slot #deco voor blobs, afgeknipt zodat de kaart niet horizontaal scrollt)
     Bars.vue           # geanimeerde horizontale balken ([label, n]), gebruikt door Genre- en PersonSlide
     TrackList.vue      # tabel met zoeken, filter op persoon/genre, sorteren

@@ -1,11 +1,9 @@
 <script setup>
 import Slide from '../Slide.vue'
 import Bars from '../Bars.vue'
-import { fmtDate } from '../../stats'
+import { fmtDate, imgUrl } from '../../stats'
 const { s, p } = defineProps({ s: Object, p: Object })
 const [topArtist, topArtistCount] = p.topArtists[0]
-// './' in de build, zodat de foto's ook onder <user>.github.io/<repo>/ laden.
-const base = import.meta.env.BASE_URL
 </script>
 
 <template>
@@ -20,7 +18,7 @@ const base = import.meta.env.BASE_URL
       </div>
       <p class="persona">{{ p.persona }}</p>
       <div v-if="p.photo" class="photo" :style="{ background: p.color }">
-        <img :src="`${base}img/${p.photo}`" alt="" />
+        <img :src="imgUrl(p.photo)" alt="" />
       </div>
       <div v-else class="photo initial" :style="{ color: p.color }" aria-hidden="true"><span>{{ p.label[0].toUpperCase() }}</span></div>
     </header>

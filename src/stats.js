@@ -18,6 +18,11 @@ const countBy = (items, key) => {
   return [...map.entries()].sort((a, b) => b[1] - a[1])
 }
 
+// Afbeeldingen staan in src/assets/img, zodat Vite ze een hash in de naam geeft: een vervangen foto
+// krijgt een nieuwe URL en is meteen zichtbaar. Data verwijst met alleen de bestandsnaam.
+const images = import.meta.glob('./assets/img/*', { eager: true, import: 'default' })
+export const imgUrl = (name) => images[`./assets/img/${name}`]
+
 export const fmtDuration = (sec) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`
 
 export function buildStats() {

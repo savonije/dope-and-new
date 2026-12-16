@@ -5,7 +5,9 @@ const deck = ref(null)
 const current = ref(0)
 const count = ref(0)
 const nudge = ref(false)
+const dragging = ref(false)
 let observer
+let drag = null
 let nudgeTimer
 
 const slides = () => [...deck.value.children]
@@ -14,6 +16,37 @@ const go = (i) => {
   const target = list[Math.max(0, Math.min(list.length - 1, i))]
   target?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' })
 }
+
+// Slepen met de muis. Touch en trackpad scrollen het deck al zelf; een muis kan dat niet.
+const onPointerDown = (e) => {
+  if (e.pointerType !== 'mouse' || e.button !== 0) return
+  e.preventDefault() // geen tekstselectie of het slepen van een foto; klikken op links blijft werken
+  drag = { id: e.pointerId, x: e.clientX, left: deck.value.scrollLeft, from: current.value, moved: false }
+}
+const onPointerMove = (e) => {
+  if (!drag) return
+  const dx = e.clientX - drag.x
+  if (!drag.moved) {
+    if (Math.abs(dx) < 6) return // kleine beweging = gewone klik
+    drag.moved = true
+    dragging.value = true // snap uit, anders springt het deck tijdens het slepen terug
+    deck.value.setPointerCapture(drag.id)
+  }
+  deck.value.scrollLeft = drag.left - dx
+}
+const onPointerUp = (e) => {
+  if (!drag) return
+  const { moved, from, x } = drag
+  drag = null
+  if (!moved) return
+  const dx = e.clientX - x
+  go(from + (dx < -60 ? 1 : dx > 60 ? -1 : 0))
+  // Snap pas weer aan als de animatie klaar is (setTimeout voor browsers zonder scrollend).
+  const done = () => { dragging.value = false }
+  deck.value.addEventListener('scrollend', done, { once: true })
+  setTimeout(done, 700)
+}
+
 const onKey = (e) => {
   if (e.target.closest?.('input, select, textarea')) return
   if (e.key === 'ArrowRight') go(current.value + 1)
@@ -42,7 +75,11 @@ onBeforeUnmount(() => { observer?.disconnect(); clearTimeout(nudgeTimer); remove
 
 <template>
   <div class="wrap">
-    <main ref="deck" class="deck" :class="{ nudge }" @animationend="nudge = false"><slot /></main>
+    <main
+      ref="deck" class="deck" :class="{ nudge, dragging }"
+      @animationend="nudge = false"
+      @pointerdown="onPointerDown" @pointermove="onPointerMove" @pointerup="onPointerUp" @pointercancel="onPointerUp"
+    ><slot /></main>
     <nav>
       <button aria-label="Vorige" :disabled="current === 0" @click="go(current - 1)">←</button>
       <div class="dots">
@@ -60,6 +97,8 @@ onBeforeUnmount(() => { observer?.disconnect(); clearTimeout(nudgeTimer); remove
   height: min(100svh, 820px);
 }
 .deck::-webkit-scrollbar { display: none; }
+@media (pointer: fine) { .deck { cursor: grab; } }
+.deck.dragging { scroll-snap-type: none; cursor: grabbing; }
 .deck > :deep(*) { flex: 0 0 100%; scroll-snap-align: start; }
 .nudge > :deep(*) { animation: peek 1.6s cubic-bezier(0.3, 0, 0.2, 1); }
 @keyframes peek {

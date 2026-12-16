@@ -9,6 +9,21 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet" />
+    <script>
+      // GitHub Pages laat browsers index.html 10 min cachen (header niet aan te passen). Haal de live
+      // versie op zonder cache; verwijst die naar een andere bundel, herlaad dan één keer per nieuwe deploy.
+      fetch(location.href, { cache: 'no-store' })
+        .then((r) => r.text())
+        .then((html) => {
+          const bundle = (doc) => doc.querySelector('script[type="module"][src]')?.getAttribute('src')
+          const live = bundle(new DOMParser().parseFromString(html, 'text/html'))
+          if (live && live !== bundle(document) && sessionStorage.reloadedFor !== live) {
+            sessionStorage.reloadedFor = live
+            location.reload()
+          }
+        })
+        .catch(() => {})
+    </script>
   </head>
   <body>
     <div id="app"></div>

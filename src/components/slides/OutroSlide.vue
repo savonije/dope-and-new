@@ -1,8 +1,8 @@
 <script setup>
 import Slide from '../Slide.vue'
+import { imgUrl } from '../../stats'
 const { s } = defineProps({ s: Object })
 const hours = (s.totalSec / 3600).toFixed(1).replace('.', ',')
-const base = import.meta.env.BASE_URL
 </script>
 
 <template>
@@ -18,7 +18,7 @@ const base = import.meta.env.BASE_URL
     </p>
     <div class="ctas">
       <a class="next" :href="s.playlist.nextUrl">
-        <img v-if="s.playlist.nextCover" :src="`${base}img/${s.playlist.nextCover}`" alt="" />
+        <img v-if="s.playlist.nextCover" :src="imgUrl(s.playlist.nextCover)" alt="" />
         <span class="cta">Open de {{ s.playlist.year + 1 }}-playlist</span>
       </a>
       <a class="cta alt" href="#nummers">Bekijk alle nummers ↓</a>
