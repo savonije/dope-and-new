@@ -22,7 +22,7 @@ const pill = 'rounded-full px-5.5 py-3.5 font-extrabold whitespace-nowrap'
         class="group flex flex-wrap items-center gap-4 rounded-[10px] focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
         :href="s.playlist.nextUrl"
       >
-        <span v-if="s.playlist.nextCover" class="relative me-[clamp(53px,12.1vw,83px)] size-[clamp(96px,22vw,150px)] shrink-0">
+        <span v-if="s.playlist.nextCover" class="relative me-[clamp(83px,18.9vw,130px)] size-[clamp(150px,34.4vw,235px)] shrink-0">
           <span
             class="absolute inset-[4%] grid place-items-center rounded-full bg-[repeating-radial-gradient(circle,#0b0b0b_0_2px,#1d1d1d_2px_4px)] shadow-[0_8px_24px_#0006] in-view:translate-x-[60%] in-view:animate-turn in-view:transition-[translate] in-view:delay-300 in-view:duration-900 in-view:ease-snappy"
           >
@@ -36,7 +36,7 @@ const pill = 'rounded-full px-5.5 py-3.5 font-extrabold whitespace-nowrap'
         <span :class="pill" class="bg-ink text-white">Open de {{ s.playlist.year + 1 }}-playlist</span>
       </a>
       <a
-        :class="pill" class="inset-ring-2 inset-ring-current focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
+        :class="pill" class="bg-green inset-ring-2 inset-ring-current focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
         href="#nummers"
       >Bekijk alle {{ s.playlist.year }} nummers ↓</a>
     </div>

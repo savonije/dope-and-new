@@ -26,6 +26,8 @@ Vue 3 + Vite + Tailwind CSS v4, statische site, bedoeld voor GitHub Pages. Taal 
 - GitHub Pages cachet `index.html` 10 minuten. Een inline script in `index.html` haalt de live HTML op zonder cache
   en herlaadt één keer als die naar een nieuwere bundel wijst. Afbeeldingen staan in `src/assets/img/` en krijgen
   via `imgUrl()` (stats.js) een hash in hun naam, dus ook een vervangen foto is na een deploy direct zichtbaar.
+- Afbeeldingen zijn WebP op hooguit 2× hun weergavegrootte (hoezen ~480–500px, foto's ~480px):
+  `cwebp -q 80 -m 6 -resize 500 0 in.jpeg -o uit.webp`. Elk bestand in `src/assets/img/` komt via de glob in de build, laat er dus geen originelen staan.
 
 ## Structuur
 
