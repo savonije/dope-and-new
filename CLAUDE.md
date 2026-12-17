@@ -130,6 +130,8 @@ Als de data verandert, kloppen deze mogelijk niet meer:
 - `ArtistSlide.vue`: de plot twist toont alleen als bijdrager "Kevin" geen nummer van artiest "Kevin" toevoegde.
 - `ArtistSlide.vue`: de albumhoes bij #1 komt uit de map `covers` (artiestnaam → afbeelding); een nieuwe #1 zonder entry toont geen hoes.
 - Persona's in `contributors.json` zijn handmatig gekozen.
+- `public/og.jpg` (linkpreview in WhatsApp e.d., 1200×630) heeft de aantallen als vaste tekst in het plaatje.
+  De `og:`-tags in `index.html` gebruiken absolute URL's naar `savonije.github.io/dope-and-new/`.
 
 ## Data opnieuw ophalen
 
