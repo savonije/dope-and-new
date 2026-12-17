@@ -35,7 +35,7 @@ const pill = 'rounded-full px-5.5 py-3.5 font-extrabold whitespace-nowrap'
             class="relative size-full -rotate-3 rounded-md object-cover shadow-[0_12px_30px_#0005] transition-transform duration-200 group-hover:rotate-0"
           />
         </span>
-        <span :class="pill" class="bg-ink text-white">Open de {{ s.playlist.year + 1 }}-playlist</span>
+        <span :class="pill" class="bg-ink text-white">Join de nieuwe {{ s.playlist.year + 1 }}-playlist</span>
       </a>
       <a
         :class="pill" class="bg-green inset-ring-2 inset-ring-current focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
