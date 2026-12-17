@@ -1,5 +1,6 @@
 <script setup>
 import Slide from '../Slide.vue'
+import Fireworks from '../Fireworks.vue'
 import { imgUrl } from '../../stats'
 const { s } = defineProps({ s: Object })
 const hours = (s.totalSec / 3600).toFixed(1).replace('.', ',')
@@ -10,6 +11,7 @@ const pill = 'rounded-full px-5.5 py-3.5 font-extrabold whitespace-nowrap'
   <Slide bg="var(--color-green)" ink="var(--color-ink)">
     <template #deco>
       <div class="blob -right-[30vmin] -bottom-[40vmin] size-[80vmin] bg-dark" />
+      <Fireworks />
     </template>
     <p class="text-[15px] font-semibold opacity-85">Dat was {{ s.playlist.year }}</p>
     <h2 class="text-[clamp(40px,9vw,96px)]">Op naar meer DOPE & NEW in {{ s.playlist.year + 1 }}</h2>
