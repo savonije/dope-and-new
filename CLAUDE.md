@@ -22,6 +22,8 @@ Vue 3 + Vite + Tailwind CSS v4, statische site, bedoeld voor GitHub Pages. Taal 
 - `npm ci` / `npm install`
 - `npm run dev` — lokale devserver
 - `npm run build` — productiebuild naar `dist/`
+- De site mag niet vindbaar zijn: `index.html` heeft `<meta name="robots" content="noindex, …">`. Voeg geen
+  `robots.txt` met `Disallow` toe: dan leest Google de noindex niet en kan de URL alsnog (zonder inhoud) in de index komen.
 - `vite.config.js` gebruikt `base: './'`, zodat de build op elk subpad werkt (`<user>.github.io/<repo>/`).
 - GitHub Pages cachet `index.html` 10 minuten. Een inline script in `index.html` haalt de live HTML op zonder cache
   en herlaadt één keer als die naar een nieuwere bundel wijst. Afbeeldingen staan in `src/assets/img/` en krijgen
