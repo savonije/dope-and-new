@@ -36,7 +36,7 @@ Vue 3 + Vite + Tailwind CSS v4, statische site, bedoeld voor GitHub Pages. Taal 
 ```
 src/
   data/
-    tracks.json        # 161 nummers, de bron van alle statistieken
+    tracks.json        # 167 nummers, de bron van alle statistieken
     contributors.json  # per bijdrager: label, persona, kleur, foto (bestandsnaam in src/assets/img/; zonder foto toont de kaart de eerste letter)
     playlist.json      # naam, url, nextUrl + nextCover (playlist van volgend jaar en hoes in src/assets/img/, op de laatste kaart), saves, snapshotdatum, jaar
   stats.js             # buildStats(): rekent alles uit tracks.json; fmtDuration, fmtDate
@@ -65,7 +65,7 @@ src/
 
 ```json
 {
-  "pos": 1,                      // positie in de playlist (1..161)
+  "pos": 1,                      // positie in de playlist (1..167)
   "id": "39sGDx9LdItlrMKBNl1JkL", // Spotify track-ID, voor de link in de nummerlijst
   "title": "solo",
   "artists": ["Fred again..", "Blanco"],
@@ -84,10 +84,10 @@ src/
   De tracklist is gevirtualiseerd: er moest gescrold worden en rijen werden verzameld per positie.
 - **Alleen de grid met `aria-label` = playlistnaam telt.** Onder de playlist staat een tweede grid
   "Recommended based on what's in this playlist" (10 nummers). Die zijn GEEN onderdeel van de playlist.
-- `approxDate`: posities 128–160 hadden relatieve datums. Omgerekend vanaf 16-12-2026:
-  "4 weeks ago" → 18 nov, "3 weeks ago" → 25 nov, "2 weeks ago" → 2 dec, "6/5/4 days ago" → 10/11/12 dec.
-  Pos 161 ("4 hours ago") is exact (16 dec). Maandtotalen kloppen, de dag niet.
-  `stats.js` sluit `approxDate`-nummers uit bij "drukste dag".
+- Bijgewerkt op 22-12-2026 (pos 162–167 erbij). Bestaande rijen houden hun opgeschoonde titel en artiesten; alleen datums zijn bijgewerkt.
+- `approxDate`: posities 144 en 146–160 hebben een geschatte datum, omdat Spotify alleen "x weeks/days ago" toonde.
+  Spotify rondt weken af (12 dagen = "2 weeks ago") en toont na ruim 4 weken de exacte datum; een latere meting kan schattingen dus vervangen.
+  Maandtotalen kloppen, de dag niet per se. `stats.js` sluit `approxDate`-nummers uit bij "drukste dag".
 - **Naamgelijkenis:** de Nederlandse rapper Kevin heet in de data gewoon `"Kevin"`, net als bijdrager/eigenaar `"Kevin"`.
   Dat botst niet: artiesten (`artists`) en bijdragers (`addedBy`) worden nergens door elkaar gebruikt. Alle 8 nummers van de rapper zijn toegevoegd door Stefan en Rob.
 - "Ye" en "Kanye West" stonden in Spotify als twee artiesten op dezelfde nummers; in de data staat alleen "Ye".
@@ -106,7 +106,7 @@ EDM & Dance · Hiphop & Rap · Bass & Dubstep · Drum & Bass · Soul, Funk & R&B
 Onzekere toekenningen (gok, controleren): Le P (5), NM (15), De Nachtwacht (13), Jack Shore (36),
 DRAY (51), STRAENGE (56), civilian (86), COSMOS JONES (102), JOHN MERXIA (105), DaLu JaVa (111),
 Subsurface (112), Astral Weeks (156), OBS (160), Lamme Frans (27), Outsiders & Zany (96),
-Johannes Schuster (142), Dimension/Ben Nicky (82). `山口 直子 – UNBROKEN WRATH` (77) staat op "Overig".
+Johannes Schuster (142), Dimension/Ben Nicky (82), Hardwell & Carston (164). `山口 直子 – UNBROKEN WRATH` (77) staat op "Overig".
 Genre wijzigen = alleen het veld `genre` in `tracks.json` aanpassen.
 
 ## Kernstatistieken (snapshot)
@@ -114,9 +114,9 @@ Genre wijzigen = alleen het veld `genre` in `tracks.json` aanpassen.
 `stats.js` telt alleen nummers die in `playlist.year` zijn toegevoegd. Het ene nummer uit december 2025
 ("solo", Fred again.., door Kevin) staat wel in `tracks.json` maar telt nergens mee, ook niet in de nummerlijst.
 
-160 nummers · 8 u 24 min · gem. 3:09 · 249 unieke artiesten (219 één keer) · 99 samenwerkingen ·
-34 explicit. Bijdragers: Kevin 63, Stefan 49, wilnoordhof 34, Rob 7, Lorenz 5, Bart 1, Andy 1.
-Top-artiesten: Kevin 8, Tame Impala 4, Kybba 4, Coone/Gorillaz/Skrillex 3.
+166 nummers · 8 u 44 min · gem. 3:10 · 254 unieke artiesten (220 één keer) · 104 samenwerkingen ·
+35 explicit. Bijdragers: Kevin 67, Stefan 51, wilnoordhof 34, Rob 7, Lorenz 5, Bart 1, Andy 1.
+Top-artiesten: Kevin 8, Tame Impala 5, Kybba 4, Coone/Gorillaz/Skrillex/Joy Anonymous/Tamaraebi 3.
 Piekmaand november (32). Drukste exacte dag: 4 jan 2026 (9).
 
 ## Teksten die NIET uit de data komen
