@@ -36,7 +36,7 @@ Vue 3 + Vite + Tailwind CSS v4, statische site, bedoeld voor GitHub Pages. Taal 
 ```
 src/
   data/
-    tracks.json        # 167 nummers, de bron van alle statistieken
+    tracks.json        # 165 nummers, de bron van alle statistieken
     contributors.json  # per bijdrager: label, persona, kleur, foto (bestandsnaam in src/assets/img/; zonder foto toont de kaart de eerste letter)
     playlist.json      # naam, url, nextUrl + nextCover (playlist van volgend jaar en hoes in src/assets/img/, op de laatste kaart), saves, snapshotdatum, jaar
   stats.js             # buildStats(): rekent alles uit tracks.json; fmtDuration, fmtDate
@@ -65,7 +65,7 @@ src/
 
 ```json
 {
-  "pos": 1,                      // positie in de playlist (1..167)
+  "pos": 1,                      // positie in de playlist (1..165)
   "id": "39sGDx9LdItlrMKBNl1JkL", // Spotify track-ID, voor de link in de nummerlijst
   "title": "solo",
   "artists": ["Fred again..", "Blanco"],
@@ -84,7 +84,7 @@ src/
   De tracklist is gevirtualiseerd: er moest gescrold worden en rijen werden verzameld per positie.
 - **Alleen de grid met `aria-label` = playlistnaam telt.** Onder de playlist staat een tweede grid
   "Recommended based on what's in this playlist" (10 nummers). Die zijn GEEN onderdeel van de playlist.
-- Bijgewerkt op 22-12-2026 (pos 162–167 erbij). Bestaande rijen houden hun opgeschoonde titel en artiesten; alleen datums zijn bijgewerkt.
+- Bijgewerkt op 22-12-2026 (pos 162–165 erbij). Bestaande rijen houden hun opgeschoonde titel en artiesten; alleen datums zijn bijgewerkt.
 - `approxDate`: posities 144 en 146–160 hebben een geschatte datum, omdat Spotify alleen "x weeks/days ago" toonde.
   Spotify rondt weken af (12 dagen = "2 weeks ago") en toont na ruim 4 weken de exacte datum; een latere meting kan schattingen dus vervangen.
   Maandtotalen kloppen, de dag niet per se. `stats.js` sluit `approxDate`-nummers uit bij "drukste dag".
@@ -114,9 +114,9 @@ Genre wijzigen = alleen het veld `genre` in `tracks.json` aanpassen.
 `stats.js` telt alleen nummers die in `playlist.year` zijn toegevoegd. Het ene nummer uit december 2025
 ("solo", Fred again.., door Kevin) staat wel in `tracks.json` maar telt nergens mee, ook niet in de nummerlijst.
 
-166 nummers · 8 u 44 min · gem. 3:10 · 254 unieke artiesten (220 één keer) · 104 samenwerkingen ·
-35 explicit. Bijdragers: Kevin 67, Stefan 51, wilnoordhof 34, Rob 7, Lorenz 5, Bart 1, Andy 1.
-Top-artiesten: Kevin 8, Tame Impala 5, Kybba 4, Coone/Gorillaz/Skrillex/Joy Anonymous/Tamaraebi 3.
+164 nummers · 8 u 36 min · gem. 3:09 · 254 unieke artiesten (222 één keer) · 102 samenwerkingen ·
+35 explicit. Bijdragers: Kevin 65, Stefan 51, wilnoordhof 34, Rob 7, Lorenz 5, Bart 1, Andy 1.
+Top-artiesten: Kevin 8, Tame Impala 5, Kybba 4, Coone/Gorillaz/Skrillex 3.
 Piekmaand november (32). Drukste exacte dag: 4 jan 2026 (9).
 
 ## Teksten die NIET uit de data komen

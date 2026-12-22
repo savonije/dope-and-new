@@ -2434,7 +2434,7 @@
  {
   "pos": 165,
   "id": "0gifDQ5kohHX7UqNb1myz4",
-  "title": "JOY (Nobody Ever) (7\" Mix)",
+  "title": "JOY (Nobody Ever)",
   "artists": [
    "Joy Anonymous",
    "Tamaraebi"
@@ -2443,36 +2443,6 @@
   "addedAt": "2026-12-22",
   "approxDate": false,
   "duration": 212,
-  "explicit": false,
-  "genre": "House & Techno"
- },
- {
-  "pos": 166,
-  "id": "3n8KmBfY0xMNWn3pRIGilu",
-  "title": "JOY (Nobody Ever) (Source)",
-  "artists": [
-   "Joy Anonymous",
-   "Tamaraebi"
-  ],
-  "addedBy": "Kevin",
-  "addedAt": "2026-12-22",
-  "approxDate": false,
-  "duration": 178,
-  "explicit": false,
-  "genre": "House & Techno"
- },
- {
-  "pos": 167,
-  "id": "4Qi4HN4SGW7FQj9qIRxTbX",
-  "title": "JOY (Nobody Ever) (10\" Mix)",
-  "artists": [
-   "Joy Anonymous",
-   "Tamaraebi"
-  ],
-  "addedBy": "Kevin",
-  "addedAt": "2026-12-22",
-  "approxDate": false,
-  "duration": 346,
   "explicit": false,
   "genre": "House & Techno"
  }
